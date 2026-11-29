@@ -1,0 +1,1135 @@
+{
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.019,
+   "end": 0.204,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "does",
+   "start": 0.204,
+   "end": 0.389,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "\"natural\"",
+   "start": 0.389,
+   "end": 0.858,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "skincare",
+   "start": 0.858,
+   "end": 1.327,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "still",
+   "start": 1.327,
+   "end": 1.512,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "irritate",
+   "start": 1.512,
+   "end": 2.123,
+   "key": true,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "your",
+   "start": 2.123,
+   "end": 2.308,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "skin?",
+   "start": 2.308,
+   "end": 2.493,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "Because",
+   "start": 3.068,
+   "end": 3.594,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "natural",
+   "start": 3.594,
+   "end": 4.119,
+   "key": true,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "doesn't",
+   "start": 4.119,
+   "end": 4.326,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "mean",
+   "start": 4.326,
+   "end": 4.533,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "gentle.",
+   "start": 4.533,
+   "end": 4.899,
+   "key": true,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "Your",
+   "start": 5.31,
+   "end": 5.539,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "skin",
+   "start": 5.539,
+   "end": 5.768,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "doesn't",
+   "start": 5.768,
+   "end": 5.997,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "read",
+   "start": 5.997,
+   "end": 6.226,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "the",
+   "start": 6.226,
+   "end": 6.455,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "label.",
+   "start": 6.455,
+   "end": 6.859,
+   "key": true,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "It",
+   "start": 7.264,
+   "end": 7.462,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "reacts",
+   "start": 7.462,
+   "end": 7.659,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "to",
+   "start": 7.659,
+   "end": 7.856,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "molecules.",
+   "start": 7.856,
+   "end": 8.509,
+   "key": true,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "Plants",
+   "start": 9.097,
+   "end": 9.304,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "make",
+   "start": 9.304,
+   "end": 9.67,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "strong",
+   "start": 9.67,
+   "end": 9.877,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "chemicals",
+   "start": 9.877,
+   "end": 10.401,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "to",
+   "start": 10.401,
+   "end": 10.608,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "defend",
+   "start": 10.608,
+   "end": 10.974,
+   "key": true,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "themselves.",
+   "start": 10.974,
+   "end": 11.499,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "Poison",
+   "start": 11.897,
+   "end": 12.265,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "ivy",
+   "start": 12.265,
+   "end": 12.633,
+   "key": true,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "is",
+   "start": 12.633,
+   "end": 12.84,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "natural",
+   "start": 12.84,
+   "end": 13.368,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "too.",
+   "start": 13.368,
+   "end": 13.576,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "Essential",
+   "start": 14.166,
+   "end": 14.715,
+   "key": false,
+   "s": 3,
+   "line": 8
+  },
+  {
+   "text": "oils",
+   "start": 14.715,
+   "end": 14.932,
+   "key": false,
+   "s": 3,
+   "line": 8
+  },
+  {
+   "text": "pack",
+   "start": 14.932,
+   "end": 15.148,
+   "key": false,
+   "s": 3,
+   "line": 8
+  },
+  {
+   "text": "those",
+   "start": 15.148,
+   "end": 15.531,
+   "key": false,
+   "s": 3,
+   "line": 8
+  },
+  {
+   "text": "chemicals",
+   "start": 15.531,
+   "end": 16.081,
+   "key": false,
+   "s": 3,
+   "line": 9
+  },
+  {
+   "text": "into",
+   "start": 16.081,
+   "end": 16.464,
+   "key": false,
+   "s": 3,
+   "line": 9
+  },
+  {
+   "text": "a",
+   "start": 16.464,
+   "end": 16.68,
+   "key": false,
+   "s": 3,
+   "line": 9
+  },
+  {
+   "text": "few",
+   "start": 16.68,
+   "end": 16.897,
+   "key": false,
+   "s": 3,
+   "line": 9
+  },
+  {
+   "text": "drops.",
+   "start": 16.897,
+   "end": 17.113,
+   "key": true,
+   "s": 3,
+   "line": 9
+  },
+  {
+   "text": "Nearly",
+   "start": 17.51,
+   "end": 17.824,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "80",
+   "start": 17.824,
+   "end": 18.233,
+   "key": true,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "of",
+   "start": 18.233,
+   "end": 18.41,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "them",
+   "start": 18.41,
+   "end": 18.588,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "have",
+   "start": 18.588,
+   "end": 18.901,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "caused",
+   "start": 18.901,
+   "end": 19.215,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "skin",
+   "start": 19.215,
+   "end": 19.392,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "allergies,",
+   "start": 19.392,
+   "end": 19.843,
+   "key": true,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "including",
+   "start": 20.19,
+   "end": 20.714,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "tea",
+   "start": 20.714,
+   "end": 20.921,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "tree,",
+   "start": 20.921,
+   "end": 21.127,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "orange",
+   "start": 21.438,
+   "end": 21.906,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "and",
+   "start": 21.906,
+   "end": 22.09,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "ylang-ylang.",
+   "start": 22.09,
+   "end": 22.7,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "Some",
+   "start": 23.277,
+   "end": 23.58,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "get",
+   "start": 23.58,
+   "end": 23.751,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "harsher",
+   "start": 23.751,
+   "end": 24.054,
+   "key": true,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "with",
+   "start": 24.054,
+   "end": 24.225,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "time.",
+   "start": 24.225,
+   "end": 24.528,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "Scent",
+   "start": 24.943,
+   "end": 25.202,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "molecules",
+   "start": 25.202,
+   "end": 26.058,
+   "key": true,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "found",
+   "start": 26.058,
+   "end": 26.317,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "in",
+   "start": 26.317,
+   "end": 26.576,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "lavender",
+   "start": 26.576,
+   "end": 27.233,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "and",
+   "start": 27.233,
+   "end": 27.492,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "citrus",
+   "start": 27.492,
+   "end": 27.95,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "react",
+   "start": 27.95,
+   "end": 28.209,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "with",
+   "start": 28.209,
+   "end": 28.468,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "air",
+   "start": 28.468,
+   "end": 28.727,
+   "key": true,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "and",
+   "start": 28.727,
+   "end": 28.986,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "form",
+   "start": 28.986,
+   "end": 29.245,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "stronger",
+   "start": 29.245,
+   "end": 29.703,
+   "key": true,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "allergens.",
+   "start": 29.703,
+   "end": 30.36,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "Dermatologists",
+   "start": 30.941,
+   "end": 31.977,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "even",
+   "start": 31.977,
+   "end": 32.427,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "warn",
+   "start": 32.427,
+   "end": 32.681,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "that",
+   "start": 32.681,
+   "end": 32.936,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "\"unscented\"",
+   "start": 32.936,
+   "end": 33.581,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "or",
+   "start": 33.581,
+   "end": 33.835,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "botanical",
+   "start": 33.835,
+   "end": 34.676,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "products",
+   "start": 34.676,
+   "end": 35.126,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "can",
+   "start": 35.126,
+   "end": 35.38,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "still",
+   "start": 35.38,
+   "end": 35.634,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "hide",
+   "start": 35.634,
+   "end": 36.084,
+   "key": true,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "fragrance",
+   "start": 36.084,
+   "end": 36.729,
+   "key": true,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "ingredients.",
+   "start": 36.729,
+   "end": 37.374,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "So",
+   "start": 37.957,
+   "end": 38.174,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "read",
+   "start": 38.174,
+   "end": 38.39,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "the",
+   "start": 38.39,
+   "end": 38.606,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "ingredient",
+   "start": 38.606,
+   "end": 39.156,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "list,",
+   "start": 39.156,
+   "end": 39.372,
+   "key": true,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "not",
+   "start": 39.61,
+   "end": 39.788,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "the",
+   "start": 39.788,
+   "end": 39.966,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "front",
+   "start": 39.966,
+   "end": 40.144,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "label.",
+   "start": 40.144,
+   "end": 40.459,
+   "key": true,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "Test",
+   "start": 40.854,
+   "end": 41.054,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "new",
+   "start": 41.054,
+   "end": 41.254,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "products",
+   "start": 41.254,
+   "end": 41.608,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "on",
+   "start": 41.608,
+   "end": 41.808,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "your",
+   "start": 41.808,
+   "end": 42.007,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "inner",
+   "start": 42.007,
+   "end": 42.361,
+   "key": true,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "arm,",
+   "start": 42.361,
+   "end": 42.561,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "twice",
+   "start": 42.899,
+   "end": 43.168,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "a",
+   "start": 43.168,
+   "end": 43.32,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "day",
+   "start": 43.32,
+   "end": 43.472,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "for",
+   "start": 43.472,
+   "end": 43.624,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "7",
+   "start": 43.624,
+   "end": 43.976,
+   "key": true,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "to",
+   "start": 43.976,
+   "end": 44.128,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "10",
+   "start": 44.128,
+   "end": 44.479,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "days.",
+   "start": 44.479,
+   "end": 44.631,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "If",
+   "start": 45.03,
+   "end": 45.237,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "your",
+   "start": 45.237,
+   "end": 45.445,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "skin",
+   "start": 45.445,
+   "end": 45.653,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "reacts",
+   "start": 45.653,
+   "end": 45.86,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "easily,",
+   "start": 45.86,
+   "end": 46.387,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "choose",
+   "start": 46.612,
+   "end": 46.957,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "fragrance-free.",
+   "start": 46.957,
+   "end": 47.603,
+   "key": true,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "Natural",
+   "start": 48.179,
+   "end": 48.748,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "isn't",
+   "start": 48.748,
+   "end": 48.972,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "good",
+   "start": 48.972,
+   "end": 49.196,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "or",
+   "start": 49.196,
+   "end": 49.42,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "bad.",
+   "start": 49.42,
+   "end": 49.644,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "It's",
+   "start": 50.066,
+   "end": 50.292,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "chemistry.",
+   "start": 50.292,
+   "end": 50.865,
+   "key": true,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "Glowi",
+   "start": 51.278,
+   "end": 51.639,
+   "key": true,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "helps",
+   "start": 51.639,
+   "end": 51.842,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "you",
+   "start": 51.842,
+   "end": 52.046,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "check",
+   "start": 52.046,
+   "end": 52.25,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "what's",
+   "start": 52.25,
+   "end": 52.454,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "really",
+   "start": 52.454,
+   "end": 52.815,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "in",
+   "start": 52.815,
+   "end": 53.019,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "your",
+   "start": 53.019,
+   "end": 53.222,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "products.",
+   "start": 53.222,
+   "end": 53.583,
+   "key": false,
+   "s": 7,
+   "line": 32
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.019,
+   "end": 2.493
+  },
+  {
+   "start": 3.068,
+   "end": 8.509
+  },
+  {
+   "start": 9.097,
+   "end": 13.576
+  },
+  {
+   "start": 14.166,
+   "end": 22.7
+  },
+  {
+   "start": 23.277,
+   "end": 30.36
+  },
+  {
+   "start": 30.941,
+   "end": 37.374
+  },
+  {
+   "start": 37.957,
+   "end": 47.603
+  },
+  {
+   "start": 48.179,
+   "end": 53.583
+  }
+ ],
+ "voEnd": 53.583
+}
