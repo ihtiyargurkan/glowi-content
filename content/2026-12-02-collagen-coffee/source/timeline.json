@@ -1,0 +1,1135 @@
+{
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.016,
+   "end": 0.236,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "isn't",
+   "start": 0.236,
+   "end": 0.456,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "your",
+   "start": 0.456,
+   "end": 0.677,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "skin",
+   "start": 0.677,
+   "end": 0.897,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "getting",
+   "start": 0.897,
+   "end": 1.287,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "firmer,",
+   "start": 1.287,
+   "end": 1.677,
+   "key": true,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "even",
+   "start": 2.073,
+   "end": 2.373,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "with",
+   "start": 2.373,
+   "end": 2.542,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "collagen",
+   "start": 2.542,
+   "end": 2.973,
+   "key": true,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "in",
+   "start": 2.973,
+   "end": 3.143,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "your",
+   "start": 3.143,
+   "end": 3.312,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "coffee",
+   "start": 3.312,
+   "end": 3.612,
+   "key": true,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "every",
+   "start": 3.612,
+   "end": 4.043,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "morning?",
+   "start": 4.043,
+   "end": 4.343,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "Because",
+   "start": 4.916,
+   "end": 5.453,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "collagen",
+   "start": 5.453,
+   "end": 5.99,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "doesn't",
+   "start": 5.99,
+   "end": 6.201,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "travel",
+   "start": 6.201,
+   "end": 6.575,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "straight",
+   "start": 6.575,
+   "end": 6.787,
+   "key": true,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "from",
+   "start": 6.787,
+   "end": 6.999,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "your",
+   "start": 6.999,
+   "end": 7.21,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "cup",
+   "start": 7.21,
+   "end": 7.422,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "to",
+   "start": 7.422,
+   "end": 7.633,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "your",
+   "start": 7.633,
+   "end": 7.845,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "face.",
+   "start": 7.845,
+   "end": 8.219,
+   "key": true,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "Your",
+   "start": 8.806,
+   "end": 9.006,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "stomach",
+   "start": 9.006,
+   "end": 9.361,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "digests",
+   "start": 9.361,
+   "end": 9.715,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "it",
+   "start": 9.715,
+   "end": 9.915,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "like",
+   "start": 9.915,
+   "end": 10.269,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "any",
+   "start": 10.269,
+   "end": 10.623,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "other",
+   "start": 10.623,
+   "end": 10.978,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "protein.",
+   "start": 10.978,
+   "end": 11.332,
+   "key": true,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "It",
+   "start": 11.746,
+   "end": 11.965,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "cuts",
+   "start": 11.965,
+   "end": 12.185,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "the",
+   "start": 12.185,
+   "end": 12.405,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "chains",
+   "start": 12.405,
+   "end": 12.624,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "into",
+   "start": 12.624,
+   "end": 13.013,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "tiny",
+   "start": 13.013,
+   "end": 13.401,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "pieces,",
+   "start": 13.401,
+   "end": 13.79,
+   "key": true,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "and",
+   "start": 14.142,
+   "end": 14.309,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "your",
+   "start": 14.309,
+   "end": 14.475,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "blood",
+   "start": 14.475,
+   "end": 14.642,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "carries",
+   "start": 14.642,
+   "end": 14.936,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "them",
+   "start": 14.936,
+   "end": 15.103,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "everywhere.",
+   "start": 15.103,
+   "end": 15.781,
+   "key": true,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "In",
+   "start": 16.388,
+   "end": 16.616,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "your",
+   "start": 16.616,
+   "end": 16.844,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "skin,",
+   "start": 16.844,
+   "end": 17.072,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "collagen",
+   "start": 17.351,
+   "end": 17.834,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "is",
+   "start": 17.834,
+   "end": 18.024,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "a",
+   "start": 18.024,
+   "end": 18.215,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "net",
+   "start": 18.215,
+   "end": 18.405,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "of",
+   "start": 18.405,
+   "end": 18.595,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "springs",
+   "start": 18.595,
+   "end": 18.786,
+   "key": true,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "that",
+   "start": 18.786,
+   "end": 18.976,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "keeps",
+   "start": 18.976,
+   "end": 19.166,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "it",
+   "start": 19.166,
+   "end": 19.357,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "firm.",
+   "start": 19.357,
+   "end": 19.547,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "Sun",
+   "start": 19.96,
+   "end": 20.181,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "and",
+   "start": 20.181,
+   "end": 20.401,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "time",
+   "start": 20.401,
+   "end": 20.791,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "snap",
+   "start": 20.791,
+   "end": 21.012,
+   "key": true,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "them",
+   "start": 21.012,
+   "end": 21.232,
+   "key": false,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "faster",
+   "start": 21.232,
+   "end": 21.622,
+   "key": false,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "than",
+   "start": 21.622,
+   "end": 21.843,
+   "key": false,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "you",
+   "start": 21.843,
+   "end": 22.063,
+   "key": false,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "rebuild.",
+   "start": 22.063,
+   "end": 22.453,
+   "key": false,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "So",
+   "start": 23.046,
+   "end": 23.234,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "does",
+   "start": 23.234,
+   "end": 23.422,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "the",
+   "start": 23.422,
+   "end": 23.61,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "powder",
+   "start": 23.61,
+   "end": 23.942,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "help?",
+   "start": 23.942,
+   "end": 24.13,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "A",
+   "start": 24.556,
+   "end": 24.859,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "2025",
+   "start": 24.859,
+   "end": 25.557,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "review",
+   "start": 25.557,
+   "end": 26.092,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "of",
+   "start": 26.092,
+   "end": 26.395,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "23",
+   "start": 26.395,
+   "end": 27.093,
+   "key": true,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "trials",
+   "start": 27.093,
+   "end": 27.395,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "with",
+   "start": 27.395,
+   "end": 27.698,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "1,474",
+   "start": 27.698,
+   "end": 28.396,
+   "key": true,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "people",
+   "start": 28.396,
+   "end": 28.931,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "found",
+   "start": 28.931,
+   "end": 29.234,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "better",
+   "start": 29.234,
+   "end": 29.769,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "hydration",
+   "start": 29.769,
+   "end": 30.537,
+   "key": true,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "and",
+   "start": 30.537,
+   "end": 30.84,
+   "key": false,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "elasticity",
+   "start": 30.84,
+   "end": 32.073,
+   "key": true,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "overall.",
+   "start": 32.073,
+   "end": 32.841,
+   "key": false,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "But",
+   "start": 33.419,
+   "end": 33.613,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "only",
+   "start": 33.613,
+   "end": 33.958,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "in",
+   "start": 33.958,
+   "end": 34.153,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "studies",
+   "start": 34.153,
+   "end": 34.498,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "funded",
+   "start": 34.498,
+   "end": 34.842,
+   "key": false,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "by",
+   "start": 34.842,
+   "end": 35.037,
+   "key": false,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "companies.",
+   "start": 35.037,
+   "end": 35.532,
+   "key": true,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "Independent",
+   "start": 35.93,
+   "end": 36.756,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "and",
+   "start": 36.756,
+   "end": 37.006,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "high-quality",
+   "start": 37.006,
+   "end": 37.833,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "trials",
+   "start": 37.833,
+   "end": 38.082,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "found",
+   "start": 38.082,
+   "end": 38.332,
+   "key": false,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "no",
+   "start": 38.332,
+   "end": 38.582,
+   "key": false,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "clear",
+   "start": 38.582,
+   "end": 38.832,
+   "key": false,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "effect.",
+   "start": 38.832,
+   "end": 39.274,
+   "key": true,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "So",
+   "start": 39.859,
+   "end": 40.054,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "protect",
+   "start": 40.054,
+   "end": 40.399,
+   "key": true,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "the",
+   "start": 40.399,
+   "end": 40.594,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "springs",
+   "start": 40.594,
+   "end": 40.789,
+   "key": true,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "you",
+   "start": 40.789,
+   "end": 40.984,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "have.",
+   "start": 40.984,
+   "end": 41.329,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "Daily",
+   "start": 41.765,
+   "end": 42.242,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "sunscreen,",
+   "start": 42.242,
+   "end": 42.719,
+   "key": true,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "enough",
+   "start": 42.972,
+   "end": 43.361,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "protein",
+   "start": 43.361,
+   "end": 43.751,
+   "key": true,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "and",
+   "start": 43.751,
+   "end": 43.971,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "vitamin",
+   "start": 43.971,
+   "end": 44.531,
+   "key": true,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "C,",
+   "start": 44.531,
+   "end": 44.751,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "and",
+   "start": 45.026,
+   "end": 45.201,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "retinol",
+   "start": 45.201,
+   "end": 45.645,
+   "key": true,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "at",
+   "start": 45.645,
+   "end": 45.82,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "night.",
+   "start": 45.82,
+   "end": 45.995,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "Firm",
+   "start": 46.592,
+   "end": 46.825,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "skin",
+   "start": 46.825,
+   "end": 47.058,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "isn't",
+   "start": 47.058,
+   "end": 47.291,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "something",
+   "start": 47.291,
+   "end": 47.882,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "you",
+   "start": 47.882,
+   "end": 48.114,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "drink.",
+   "start": 48.114,
+   "end": 48.347,
+   "key": true,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "It's",
+   "start": 48.761,
+   "end": 48.953,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "something",
+   "start": 48.953,
+   "end": 49.439,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "you",
+   "start": 49.439,
+   "end": 49.631,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "protect.",
+   "start": 49.631,
+   "end": 49.97,
+   "key": true,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "Glowi",
+   "start": 50.382,
+   "end": 50.751,
+   "key": true,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "helps",
+   "start": 50.751,
+   "end": 50.96,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "you",
+   "start": 50.96,
+   "end": 51.169,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "see",
+   "start": 51.169,
+   "end": 51.378,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "what's",
+   "start": 51.378,
+   "end": 51.587,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "really",
+   "start": 51.587,
+   "end": 51.957,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "changing.",
+   "start": 51.957,
+   "end": 52.327,
+   "key": false,
+   "s": 7,
+   "line": 32
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.016,
+   "end": 4.343
+  },
+  {
+   "start": 4.916,
+   "end": 8.219
+  },
+  {
+   "start": 8.806,
+   "end": 15.781
+  },
+  {
+   "start": 16.388,
+   "end": 22.453
+  },
+  {
+   "start": 23.046,
+   "end": 32.841
+  },
+  {
+   "start": 33.419,
+   "end": 39.274
+  },
+  {
+   "start": 39.859,
+   "end": 45.995
+  },
+  {
+   "start": 46.592,
+   "end": 52.327
+  }
+ ],
+ "voEnd": 52.327
+}
