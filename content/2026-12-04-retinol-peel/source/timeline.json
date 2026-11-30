@@ -1,0 +1,1127 @@
+{
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.022,
+   "end": 0.225,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "does",
+   "start": 0.225,
+   "end": 0.428,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "retinol",
+   "start": 0.428,
+   "end": 0.943,
+   "key": true,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "make",
+   "start": 0.943,
+   "end": 1.302,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "your",
+   "start": 1.302,
+   "end": 1.505,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "skin",
+   "start": 1.505,
+   "end": 1.708,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "peel?",
+   "start": 1.708,
+   "end": 1.911,
+   "key": true,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "Is",
+   "start": 2.317,
+   "end": 2.479,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "it",
+   "start": 2.479,
+   "end": 2.641,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "getting",
+   "start": 2.641,
+   "end": 2.927,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "thinner?",
+   "start": 2.927,
+   "end": 3.214,
+   "key": true,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "It",
+   "start": 3.814,
+   "end": 4.015,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "looks",
+   "start": 4.015,
+   "end": 4.216,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "that",
+   "start": 4.216,
+   "end": 4.417,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "way.",
+   "start": 4.417,
+   "end": 4.619,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "But",
+   "start": 5.038,
+   "end": 5.233,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "the",
+   "start": 5.233,
+   "end": 5.427,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "peeling",
+   "start": 5.427,
+   "end": 5.77,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "is",
+   "start": 5.77,
+   "end": 5.964,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "only",
+   "start": 5.964,
+   "end": 6.308,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "the",
+   "start": 6.308,
+   "end": 6.502,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "very",
+   "start": 6.502,
+   "end": 6.846,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "top",
+   "start": 6.846,
+   "end": 7.04,
+   "key": true,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "layer.",
+   "start": 7.04,
+   "end": 7.234,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "Your",
+   "start": 7.815,
+   "end": 8.029,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "outer",
+   "start": 8.029,
+   "end": 8.408,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "layer",
+   "start": 8.408,
+   "end": 8.622,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "is",
+   "start": 8.622,
+   "end": 8.837,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "a",
+   "start": 8.837,
+   "end": 9.051,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "stack",
+   "start": 9.051,
+   "end": 9.265,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "of",
+   "start": 9.265,
+   "end": 9.479,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "dead",
+   "start": 9.479,
+   "end": 9.693,
+   "key": true,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "flakes.",
+   "start": 9.693,
+   "end": 10.072,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "Retinoids",
+   "start": 10.468,
+   "end": 10.954,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "speed",
+   "start": 10.954,
+   "end": 11.145,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "up",
+   "start": 11.145,
+   "end": 11.336,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "turnover",
+   "start": 11.336,
+   "end": 11.822,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "and",
+   "start": 11.822,
+   "end": 12.014,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "pack",
+   "start": 12.014,
+   "end": 12.205,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "it",
+   "start": 12.205,
+   "end": 12.396,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "tighter,",
+   "start": 12.396,
+   "end": 12.735,
+   "key": true,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "so",
+   "start": 13.003,
+   "end": 13.168,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "loose",
+   "start": 13.168,
+   "end": 13.46,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "flakes",
+   "start": 13.46,
+   "end": 13.752,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "come",
+   "start": 13.752,
+   "end": 14.045,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "off.",
+   "start": 14.045,
+   "end": 14.21,
+   "key": true,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "Underneath,",
+   "start": 14.812,
+   "end": 15.374,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "the",
+   "start": 15.504,
+   "end": 15.696,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "living",
+   "start": 15.696,
+   "end": 16.037,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "layer",
+   "start": 16.037,
+   "end": 16.229,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "gets",
+   "start": 16.229,
+   "end": 16.422,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "thicker.",
+   "start": 16.422,
+   "end": 16.762,
+   "key": true,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "In",
+   "start": 17.169,
+   "end": 17.386,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "biopsies",
+   "start": 17.386,
+   "end": 17.771,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "from",
+   "start": 17.771,
+   "end": 17.989,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "more",
+   "start": 17.989,
+   "end": 18.374,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "than",
+   "start": 18.374,
+   "end": 18.592,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "500",
+   "start": 18.592,
+   "end": 19.094,
+   "key": true,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "people",
+   "start": 19.094,
+   "end": 19.479,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "using",
+   "start": 19.479,
+   "end": 19.864,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "tretinoin,",
+   "start": 19.864,
+   "end": 20.417,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "a",
+   "start": 20.773,
+   "end": 20.989,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "stronger",
+   "start": 20.989,
+   "end": 21.371,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "retinoid,",
+   "start": 21.371,
+   "end": 21.919,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "the",
+   "start": 22.288,
+   "end": 22.449,
+   "key": false,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "epidermis",
+   "start": 22.449,
+   "end": 22.979,
+   "key": false,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "thickened.",
+   "start": 22.979,
+   "end": 23.386,
+   "key": true,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "Deeper",
+   "start": 23.97,
+   "end": 24.402,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "down,",
+   "start": 24.402,
+   "end": 24.646,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "retinol",
+   "start": 24.849,
+   "end": 25.419,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "tells",
+   "start": 25.419,
+   "end": 25.643,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "skin",
+   "start": 25.643,
+   "end": 25.867,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "to",
+   "start": 25.867,
+   "end": 26.092,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "rebuild.",
+   "start": 26.092,
+   "end": 26.488,
+   "key": true,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "In",
+   "start": 26.893,
+   "end": 27.131,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "36",
+   "start": 27.131,
+   "end": 27.679,
+   "key": true,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "people",
+   "start": 27.679,
+   "end": 28.099,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "with",
+   "start": 28.099,
+   "end": 28.336,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "an",
+   "start": 28.336,
+   "end": 28.573,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "average",
+   "start": 28.573,
+   "end": 29.359,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "age",
+   "start": 29.359,
+   "end": 29.779,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "of",
+   "start": 29.779,
+   "end": 30.016,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "87,",
+   "start": 30.016,
+   "end": 30.564,
+   "key": true,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "retinol",
+   "start": 30.564,
+   "end": 31.166,
+   "key": false,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "for",
+   "start": 31.166,
+   "end": 31.404,
+   "key": false,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "24",
+   "start": 31.404,
+   "end": 31.952,
+   "key": true,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "weeks",
+   "start": 31.952,
+   "end": 32.189,
+   "key": false,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "smoothed",
+   "start": 32.189,
+   "end": 32.609,
+   "key": false,
+   "s": 4,
+   "line": 21
+  },
+  {
+   "text": "fine",
+   "start": 32.609,
+   "end": 33.029,
+   "key": false,
+   "s": 4,
+   "line": 21
+  },
+  {
+   "text": "wrinkles",
+   "start": 33.029,
+   "end": 33.449,
+   "key": true,
+   "s": 4,
+   "line": 21
+  },
+  {
+   "text": "and",
+   "start": 33.449,
+   "end": 33.686,
+   "key": false,
+   "s": 4,
+   "line": 21
+  },
+  {
+   "text": "boosted",
+   "start": 33.686,
+   "end": 34.106,
+   "key": false,
+   "s": 4,
+   "line": 22
+  },
+  {
+   "text": "collagen",
+   "start": 34.106,
+   "end": 34.709,
+   "key": false,
+   "s": 4,
+   "line": 22
+  },
+  {
+   "text": "production.",
+   "start": 34.709,
+   "end": 35.311,
+   "key": true,
+   "s": 4,
+   "line": 22
+  },
+  {
+   "text": "The",
+   "start": 35.886,
+   "end": 36.132,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "redness",
+   "start": 36.132,
+   "end": 36.568,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "and",
+   "start": 36.568,
+   "end": 36.815,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "flaking",
+   "start": 36.815,
+   "end": 37.251,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "usually",
+   "start": 37.251,
+   "end": 37.876,
+   "key": false,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "calm",
+   "start": 37.876,
+   "end": 38.122,
+   "key": true,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "down",
+   "start": 38.122,
+   "end": 38.369,
+   "key": false,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "as",
+   "start": 38.369,
+   "end": 38.615,
+   "key": false,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "your",
+   "start": 38.615,
+   "end": 38.862,
+   "key": false,
+   "s": 5,
+   "line": 25
+  },
+  {
+   "text": "skin",
+   "start": 38.862,
+   "end": 39.108,
+   "key": false,
+   "s": 5,
+   "line": 25
+  },
+  {
+   "text": "adjusts.",
+   "start": 39.108,
+   "end": 39.544,
+   "key": false,
+   "s": 5,
+   "line": 25
+  },
+  {
+   "text": "So",
+   "start": 40.132,
+   "end": 40.406,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "start",
+   "start": 40.406,
+   "end": 40.681,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "slow.",
+   "start": 40.681,
+   "end": 40.955,
+   "key": true,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "A",
+   "start": 41.364,
+   "end": 41.532,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "pea-sized",
+   "start": 41.532,
+   "end": 41.959,
+   "key": true,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "amount",
+   "start": 41.959,
+   "end": 42.256,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "every",
+   "start": 42.256,
+   "end": 42.683,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "other",
+   "start": 42.683,
+   "end": 42.98,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "night,",
+   "start": 42.98,
+   "end": 43.149,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "moisturizer",
+   "start": 43.584,
+   "end": 44.396,
+   "key": true,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "on",
+   "start": 44.396,
+   "end": 44.641,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "top,",
+   "start": 44.641,
+   "end": 44.887,
+   "key": true,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "and",
+   "start": 45.1,
+   "end": 45.307,
+   "key": false,
+   "s": 6,
+   "line": 29
+  },
+  {
+   "text": "sunscreen",
+   "start": 45.307,
+   "end": 45.673,
+   "key": true,
+   "s": 6,
+   "line": 29
+  },
+  {
+   "text": "every",
+   "start": 45.673,
+   "end": 46.199,
+   "key": false,
+   "s": 6,
+   "line": 29
+  },
+  {
+   "text": "morning.",
+   "start": 46.199,
+   "end": 46.565,
+   "key": false,
+   "s": 6,
+   "line": 29
+  },
+  {
+   "text": "Retinol",
+   "start": 47.139,
+   "end": 47.708,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "doesn't",
+   "start": 47.708,
+   "end": 47.932,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "thin",
+   "start": 47.932,
+   "end": 48.156,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "your",
+   "start": 48.156,
+   "end": 48.379,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "skin.",
+   "start": 48.379,
+   "end": 48.603,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "It",
+   "start": 49.013,
+   "end": 49.211,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "renews",
+   "start": 49.211,
+   "end": 49.561,
+   "key": true,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "it.",
+   "start": 49.561,
+   "end": 49.759,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "Glowi",
+   "start": 50.168,
+   "end": 50.619,
+   "key": true,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "helps",
+   "start": 50.619,
+   "end": 50.874,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "you",
+   "start": 50.874,
+   "end": 51.128,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "track",
+   "start": 51.128,
+   "end": 51.383,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "how",
+   "start": 51.383,
+   "end": 51.638,
+   "key": false,
+   "s": 7,
+   "line": 33
+  },
+  {
+   "text": "yours",
+   "start": 51.638,
+   "end": 51.893,
+   "key": false,
+   "s": 7,
+   "line": 33
+  },
+  {
+   "text": "responds.",
+   "start": 51.893,
+   "end": 52.343,
+   "key": false,
+   "s": 7,
+   "line": 33
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.022,
+   "end": 3.214
+  },
+  {
+   "start": 3.814,
+   "end": 7.234
+  },
+  {
+   "start": 7.815,
+   "end": 14.21
+  },
+  {
+   "start": 14.812,
+   "end": 23.386
+  },
+  {
+   "start": 23.97,
+   "end": 35.311
+  },
+  {
+   "start": 35.886,
+   "end": 39.544
+  },
+  {
+   "start": 40.132,
+   "end": 46.565
+  },
+  {
+   "start": 47.139,
+   "end": 52.343
+  }
+ ],
+ "voEnd": 52.343
+}
