@@ -1,0 +1,1087 @@
+{
+ "words": [
+  {
+   "text": "Does",
+   "start": 0.017,
+   "end": 0.229,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "lemon",
+   "start": 0.229,
+   "end": 0.605,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "juice",
+   "start": 0.605,
+   "end": 0.981,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "really",
+   "start": 0.981,
+   "end": 1.357,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "fade",
+   "start": 1.357,
+   "end": 1.733,
+   "key": true,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "dark",
+   "start": 1.733,
+   "end": 1.946,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "spots?",
+   "start": 1.946,
+   "end": 2.158,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "It's",
+   "start": 2.742,
+   "end": 2.949,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "a",
+   "start": 2.949,
+   "end": 3.155,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "viral",
+   "start": 3.155,
+   "end": 3.52,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "kitchen",
+   "start": 3.52,
+   "end": 3.885,
+   "key": true,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "hack.",
+   "start": 3.885,
+   "end": 4.092,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "But",
+   "start": 4.513,
+   "end": 4.698,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "on",
+   "start": 4.698,
+   "end": 4.883,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "your",
+   "start": 4.883,
+   "end": 5.068,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "skin,",
+   "start": 5.068,
+   "end": 5.254,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "lemon",
+   "start": 5.5,
+   "end": 5.883,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "can",
+   "start": 5.883,
+   "end": 6.099,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "leave",
+   "start": 6.099,
+   "end": 6.482,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "spots",
+   "start": 6.482,
+   "end": 6.699,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "darker.",
+   "start": 6.699,
+   "end": 7.082,
+   "key": true,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "First,",
+   "start": 7.697,
+   "end": 7.946,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "the",
+   "start": 7.946,
+   "end": 8.195,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "acid.",
+   "start": 8.195,
+   "end": 8.636,
+   "key": true,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "Lemon",
+   "start": 9.051,
+   "end": 9.361,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "juice",
+   "start": 9.361,
+   "end": 9.67,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "has",
+   "start": 9.67,
+   "end": 9.846,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "a",
+   "start": 9.846,
+   "end": 10.021,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "pH",
+   "start": 10.021,
+   "end": 10.196,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "of",
+   "start": 10.196,
+   "end": 10.371,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "about",
+   "start": 10.371,
+   "end": 10.681,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "2.",
+   "start": 10.681,
+   "end": 11.085,
+   "key": true,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "In",
+   "start": 11.486,
+   "end": 11.78,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "a",
+   "start": 11.78,
+   "end": 12.073,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "study",
+   "start": 12.073,
+   "end": 12.593,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "of",
+   "start": 12.593,
+   "end": 12.886,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "330",
+   "start": 12.886,
+   "end": 13.564,
+   "key": true,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "people,",
+   "start": 13.564,
+   "end": 14.083,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "natural",
+   "start": 14.083,
+   "end": 14.828,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "skin",
+   "start": 14.828,
+   "end": 15.122,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "sat",
+   "start": 15.122,
+   "end": 15.416,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "near",
+   "start": 15.416,
+   "end": 15.709,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "4.7.",
+   "start": 15.709,
+   "end": 16.387,
+   "key": true,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "Every",
+   "start": 16.961,
+   "end": 17.377,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "step",
+   "start": 17.377,
+   "end": 17.541,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "down",
+   "start": 17.541,
+   "end": 17.705,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "that",
+   "start": 17.705,
+   "end": 17.868,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "scale",
+   "start": 17.868,
+   "end": 18.158,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "is",
+   "start": 18.158,
+   "end": 18.322,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "10",
+   "start": 18.322,
+   "end": 18.7,
+   "key": true,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "times",
+   "start": 18.7,
+   "end": 18.99,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "more",
+   "start": 18.99,
+   "end": 19.28,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "acidic.",
+   "start": 19.28,
+   "end": 19.695,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "That",
+   "start": 20.117,
+   "end": 20.304,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "gap",
+   "start": 20.304,
+   "end": 20.491,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "can",
+   "start": 20.491,
+   "end": 20.678,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "sting",
+   "start": 20.678,
+   "end": 20.865,
+   "key": true,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "and",
+   "start": 20.865,
+   "end": 21.052,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "irritate",
+   "start": 21.052,
+   "end": 21.671,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "your",
+   "start": 21.671,
+   "end": 21.858,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "skin.",
+   "start": 21.858,
+   "end": 22.045,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "Then,",
+   "start": 22.628,
+   "end": 22.87,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "the",
+   "start": 22.87,
+   "end": 23.112,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "sun.",
+   "start": 23.112,
+   "end": 23.354,
+   "key": true,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "Lemons",
+   "start": 23.763,
+   "end": 24.237,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "contain",
+   "start": 24.237,
+   "end": 24.711,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "furocoumarins,",
+   "start": 24.711,
+   "end": 25.804,
+   "key": true,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "molecules",
+   "start": 26.137,
+   "end": 26.908,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "that",
+   "start": 26.908,
+   "end": 27.141,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "react",
+   "start": 27.141,
+   "end": 27.374,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "with",
+   "start": 27.374,
+   "end": 27.607,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "UVA",
+   "start": 27.607,
+   "end": 28.02,
+   "key": true,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "light.",
+   "start": 28.02,
+   "end": 28.253,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "Juice",
+   "start": 28.836,
+   "end": 29.228,
+   "key": false,
+   "s": 5,
+   "line": 17
+  },
+  {
+   "text": "plus",
+   "start": 29.228,
+   "end": 29.45,
+   "key": false,
+   "s": 5,
+   "line": 17
+  },
+  {
+   "text": "sunlight",
+   "start": 29.45,
+   "end": 29.842,
+   "key": false,
+   "s": 5,
+   "line": 17
+  },
+  {
+   "text": "can",
+   "start": 29.842,
+   "end": 30.064,
+   "key": false,
+   "s": 5,
+   "line": 17
+  },
+  {
+   "text": "burn",
+   "start": 30.064,
+   "end": 30.285,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "and",
+   "start": 30.285,
+   "end": 30.507,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "blister",
+   "start": 30.507,
+   "end": 30.899,
+   "key": true,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "skin.",
+   "start": 30.899,
+   "end": 31.121,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "Then",
+   "start": 31.52,
+   "end": 31.741,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "it",
+   "start": 31.741,
+   "end": 31.962,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "can",
+   "start": 31.962,
+   "end": 32.183,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "leave",
+   "start": 32.183,
+   "end": 32.574,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "brown",
+   "start": 32.574,
+   "end": 32.795,
+   "key": true,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "marks",
+   "start": 32.795,
+   "end": 33.016,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "that",
+   "start": 33.016,
+   "end": 33.237,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "last",
+   "start": 33.237,
+   "end": 33.457,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "for",
+   "start": 33.457,
+   "end": 33.678,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "months.",
+   "start": 33.678,
+   "end": 33.899,
+   "key": true,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "So",
+   "start": 34.481,
+   "end": 34.676,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "keep",
+   "start": 34.676,
+   "end": 34.87,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "lemons",
+   "start": 34.87,
+   "end": 35.214,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "in",
+   "start": 35.214,
+   "end": 35.409,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "the",
+   "start": 35.409,
+   "end": 35.604,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "kitchen.",
+   "start": 35.604,
+   "end": 35.948,
+   "key": true,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "For",
+   "start": 36.378,
+   "end": 36.625,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "dark",
+   "start": 36.625,
+   "end": 36.872,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "spots,",
+   "start": 36.872,
+   "end": 37.119,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "wear",
+   "start": 37.119,
+   "end": 37.365,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "sunscreen",
+   "start": 37.365,
+   "end": 37.802,
+   "key": true,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "daily,",
+   "start": 37.802,
+   "end": 38.239,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "use",
+   "start": 38.239,
+   "end": 38.676,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "a",
+   "start": 38.676,
+   "end": 38.923,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "product",
+   "start": 38.923,
+   "end": 39.359,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "made",
+   "start": 39.359,
+   "end": 39.796,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "for",
+   "start": 39.796,
+   "end": 40.043,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "spots,",
+   "start": 40.043,
+   "end": 40.29,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "and",
+   "start": 40.29,
+   "end": 40.537,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "patch",
+   "start": 40.537,
+   "end": 40.784,
+   "key": true,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "test",
+   "start": 40.784,
+   "end": 41.03,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "first.",
+   "start": 41.03,
+   "end": 41.277,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "You",
+   "start": 41.867,
+   "end": 42.057,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "wanted",
+   "start": 42.057,
+   "end": 42.392,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "a",
+   "start": 42.392,
+   "end": 42.582,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "lighter",
+   "start": 42.582,
+   "end": 42.918,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "spot.",
+   "start": 42.918,
+   "end": 43.108,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "Lemon",
+   "start": 43.514,
+   "end": 43.822,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "can",
+   "start": 43.822,
+   "end": 43.996,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "make",
+   "start": 43.996,
+   "end": 44.304,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "it",
+   "start": 44.304,
+   "end": 44.478,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "darker.",
+   "start": 44.478,
+   "end": 44.786,
+   "key": true,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "Glowi",
+   "start": 45.208,
+   "end": 45.57,
+   "key": true,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "helps",
+   "start": 45.57,
+   "end": 45.775,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "you",
+   "start": 45.775,
+   "end": 45.979,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "track",
+   "start": 45.979,
+   "end": 46.184,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "how",
+   "start": 46.184,
+   "end": 46.388,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "your",
+   "start": 46.388,
+   "end": 46.593,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "spots",
+   "start": 46.593,
+   "end": 46.798,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "fade.",
+   "start": 46.798,
+   "end": 47.159,
+   "key": false,
+   "s": 7,
+   "line": 29
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.017,
+   "end": 2.158
+  },
+  {
+   "start": 2.742,
+   "end": 7.082
+  },
+  {
+   "start": 7.697,
+   "end": 16.387
+  },
+  {
+   "start": 16.961,
+   "end": 22.045
+  },
+  {
+   "start": 22.628,
+   "end": 28.253
+  },
+  {
+   "start": 28.836,
+   "end": 33.899
+  },
+  {
+   "start": 34.481,
+   "end": 41.277
+  },
+  {
+   "start": 41.867,
+   "end": 47.159
+  }
+ ],
+ "voEnd": 47.159
+}
