@@ -1,0 +1,1171 @@
+{
+ "words": [
+  {
+   "text": "Does",
+   "start": 0.018,
+   "end": 0.231,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "sweating",
+   "start": 0.231,
+   "end": 0.607,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "really",
+   "start": 0.607,
+   "end": 0.983,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "detox",
+   "start": 0.983,
+   "end": 1.36,
+   "key": true,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "your",
+   "start": 1.36,
+   "end": 1.572,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "skin?",
+   "start": 1.572,
+   "end": 1.785,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "It",
+   "start": 2.379,
+   "end": 2.57,
+   "key": false,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "feels",
+   "start": 2.57,
+   "end": 2.76,
+   "key": false,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "like",
+   "start": 2.76,
+   "end": 3.097,
+   "key": false,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "a",
+   "start": 3.097,
+   "end": 3.288,
+   "key": false,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "deep",
+   "start": 3.288,
+   "end": 3.478,
+   "key": false,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "clean.",
+   "start": 3.478,
+   "end": 3.668,
+   "key": true,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "But",
+   "start": 4.077,
+   "end": 4.279,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "sweat",
+   "start": 4.279,
+   "end": 4.48,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "is",
+   "start": 4.48,
+   "end": 4.682,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "your",
+   "start": 4.682,
+   "end": 4.884,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "body's",
+   "start": 4.884,
+   "end": 5.24,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "cooling",
+   "start": 5.24,
+   "end": 5.597,
+   "key": true,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "system,",
+   "start": 5.597,
+   "end": 5.954,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "not",
+   "start": 6.208,
+   "end": 6.383,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "its",
+   "start": 6.383,
+   "end": 6.558,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "trash",
+   "start": 6.558,
+   "end": 6.733,
+   "key": true,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "chute.",
+   "start": 6.733,
+   "end": 7.043,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "You",
+   "start": 7.683,
+   "end": 7.846,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "have",
+   "start": 7.846,
+   "end": 8.134,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "2",
+   "start": 8.134,
+   "end": 8.51,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "to",
+   "start": 8.51,
+   "end": 8.673,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "4",
+   "start": 8.673,
+   "end": 9.05,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "million",
+   "start": 9.05,
+   "end": 9.338,
+   "key": true,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "sweat",
+   "start": 9.338,
+   "end": 9.501,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "glands.",
+   "start": 9.501,
+   "end": 9.664,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "They",
+   "start": 10.067,
+   "end": 10.272,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "pump",
+   "start": 10.272,
+   "end": 10.477,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "out",
+   "start": 10.477,
+   "end": 10.682,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "mostly",
+   "start": 10.682,
+   "end": 11.046,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "water",
+   "start": 11.046,
+   "end": 11.409,
+   "key": true,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "and",
+   "start": 11.409,
+   "end": 11.614,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "salt,",
+   "start": 11.614,
+   "end": 11.819,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "and",
+   "start": 11.819,
+   "end": 12.024,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "as",
+   "start": 12.024,
+   "end": 12.229,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "it",
+   "start": 12.229,
+   "end": 12.435,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "evaporates,",
+   "start": 12.435,
+   "end": 13.271,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "you",
+   "start": 13.271,
+   "end": 13.476,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "cool",
+   "start": 13.476,
+   "end": 13.682,
+   "key": true,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "down.",
+   "start": 13.682,
+   "end": 13.887,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "Toxins",
+   "start": 14.475,
+   "end": 14.804,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "are",
+   "start": 14.804,
+   "end": 15.132,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "cleared",
+   "start": 15.132,
+   "end": 15.46,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "by",
+   "start": 15.46,
+   "end": 15.645,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "your",
+   "start": 15.645,
+   "end": 15.831,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "liver",
+   "start": 15.831,
+   "end": 16.159,
+   "key": true,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "and",
+   "start": 16.159,
+   "end": 16.345,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "kidneys.",
+   "start": 16.345,
+   "end": 16.673,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "Sweat",
+   "start": 17.08,
+   "end": 17.319,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "carries",
+   "start": 17.319,
+   "end": 17.743,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "only",
+   "start": 17.743,
+   "end": 18.166,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "traces.",
+   "start": 18.166,
+   "end": 18.59,
+   "key": true,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "Take",
+   "start": 19.177,
+   "end": 19.739,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "BPA,",
+   "start": 19.739,
+   "end": 20.057,
+   "key": true,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "a",
+   "start": 20.261,
+   "end": 20.47,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "chemical",
+   "start": 20.47,
+   "end": 21.0,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "from",
+   "start": 21.0,
+   "end": 21.209,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "plastics.",
+   "start": 21.209,
+   "end": 21.579,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "One",
+   "start": 21.979,
+   "end": 22.406,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "review",
+   "start": 22.406,
+   "end": 22.833,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "found",
+   "start": 22.833,
+   "end": 23.074,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "84",
+   "start": 23.074,
+   "end": 23.631,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "to",
+   "start": 23.631,
+   "end": 23.872,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "97%",
+   "start": 23.872,
+   "end": 24.429,
+   "key": true,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "of",
+   "start": 24.429,
+   "end": 24.67,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "it",
+   "start": 24.67,
+   "end": 24.911,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "leaves",
+   "start": 24.911,
+   "end": 25.338,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "through",
+   "start": 25.338,
+   "end": 25.579,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "urine",
+   "start": 25.579,
+   "end": 26.192,
+   "key": true,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "within",
+   "start": 26.192,
+   "end": 26.619,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "7",
+   "start": 26.619,
+   "end": 27.175,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "hours.",
+   "start": 27.175,
+   "end": 27.417,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "And",
+   "start": 27.994,
+   "end": 28.234,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "sweat",
+   "start": 28.234,
+   "end": 28.473,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "isn't",
+   "start": 28.473,
+   "end": 28.713,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "dirty.",
+   "start": 28.713,
+   "end": 29.137,
+   "key": true,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "It",
+   "start": 29.561,
+   "end": 29.794,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "carries",
+   "start": 29.794,
+   "end": 30.205,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "natural",
+   "start": 30.205,
+   "end": 30.795,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "moisturizers",
+   "start": 30.795,
+   "end": 31.564,
+   "key": true,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "and",
+   "start": 31.564,
+   "end": 31.796,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "germ-fighting",
+   "start": 31.796,
+   "end": 32.386,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "peptides.",
+   "start": 32.386,
+   "end": 32.976,
+   "key": true,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "The",
+   "start": 33.561,
+   "end": 33.763,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "problem",
+   "start": 33.763,
+   "end": 34.12,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "is",
+   "start": 34.12,
+   "end": 34.322,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "sweat",
+   "start": 34.322,
+   "end": 34.524,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "that",
+   "start": 34.524,
+   "end": 34.725,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "sits",
+   "start": 34.725,
+   "end": 34.927,
+   "key": true,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "on",
+   "start": 34.927,
+   "end": 35.129,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "your",
+   "start": 35.129,
+   "end": 35.331,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "skin.",
+   "start": 35.331,
+   "end": 35.533,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "Trapped",
+   "start": 35.947,
+   "end": 36.298,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "under",
+   "start": 36.298,
+   "end": 36.648,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "tight",
+   "start": 36.648,
+   "end": 36.846,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "clothes",
+   "start": 36.846,
+   "end": 37.197,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "or",
+   "start": 37.197,
+   "end": 37.395,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "makeup,",
+   "start": 37.395,
+   "end": 37.745,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "it",
+   "start": 38.055,
+   "end": 38.252,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "can",
+   "start": 38.252,
+   "end": 38.448,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "lead",
+   "start": 38.448,
+   "end": 38.645,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "to",
+   "start": 38.645,
+   "end": 38.841,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "breakouts.",
+   "start": 38.841,
+   "end": 39.189,
+   "key": true,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "So",
+   "start": 39.771,
+   "end": 39.954,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "after",
+   "start": 39.954,
+   "end": 40.278,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "a",
+   "start": 40.278,
+   "end": 40.46,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "workout,",
+   "start": 40.46,
+   "end": 40.784,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "rinse",
+   "start": 41.138,
+   "end": 41.473,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "with",
+   "start": 41.473,
+   "end": 41.663,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "lukewarm",
+   "start": 41.663,
+   "end": 42.144,
+   "key": true,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "water",
+   "start": 42.144,
+   "end": 42.479,
+   "key": true,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "and",
+   "start": 42.479,
+   "end": 42.669,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "a",
+   "start": 42.669,
+   "end": 42.859,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "gentle",
+   "start": 42.859,
+   "end": 43.194,
+   "key": true,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "cleanser.",
+   "start": 43.194,
+   "end": 43.53,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "Then",
+   "start": 43.939,
+   "end": 44.13,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "change",
+   "start": 44.13,
+   "end": 44.469,
+   "key": true,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "out",
+   "start": 44.469,
+   "end": 44.66,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "of",
+   "start": 44.66,
+   "end": 44.852,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "sweaty",
+   "start": 44.852,
+   "end": 45.19,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "clothes.",
+   "start": 45.19,
+   "end": 45.529,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "Sweat",
+   "start": 46.114,
+   "end": 46.392,
+   "key": false,
+   "s": 8,
+   "line": 30
+  },
+  {
+   "text": "cools",
+   "start": 46.392,
+   "end": 46.671,
+   "key": true,
+   "s": 8,
+   "line": 30
+  },
+  {
+   "text": "you.",
+   "start": 46.671,
+   "end": 46.95,
+   "key": false,
+   "s": 8,
+   "line": 30
+  },
+  {
+   "text": "Your",
+   "start": 47.365,
+   "end": 47.584,
+   "key": false,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "organs",
+   "start": 47.584,
+   "end": 47.974,
+   "key": false,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "clean",
+   "start": 47.974,
+   "end": 48.193,
+   "key": true,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "you.",
+   "start": 48.193,
+   "end": 48.413,
+   "key": false,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "Glowi",
+   "start": 48.832,
+   "end": 49.2,
+   "key": true,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "helps",
+   "start": 49.2,
+   "end": 49.409,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "you",
+   "start": 49.409,
+   "end": 49.617,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "see",
+   "start": 49.617,
+   "end": 49.826,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "how",
+   "start": 49.826,
+   "end": 50.034,
+   "key": false,
+   "s": 8,
+   "line": 33
+  },
+  {
+   "text": "your",
+   "start": 50.034,
+   "end": 50.243,
+   "key": false,
+   "s": 8,
+   "line": 33
+  },
+  {
+   "text": "skin",
+   "start": 50.243,
+   "end": 50.451,
+   "key": false,
+   "s": 8,
+   "line": 33
+  },
+  {
+   "text": "responds.",
+   "start": 50.451,
+   "end": 50.82,
+   "key": false,
+   "s": 8,
+   "line": 33
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.018,
+   "end": 1.785
+  },
+  {
+   "start": 2.379,
+   "end": 7.043
+  },
+  {
+   "start": 7.683,
+   "end": 13.887
+  },
+  {
+   "start": 14.475,
+   "end": 18.59
+  },
+  {
+   "start": 19.177,
+   "end": 27.417
+  },
+  {
+   "start": 27.994,
+   "end": 32.976
+  },
+  {
+   "start": 33.561,
+   "end": 39.189
+  },
+  {
+   "start": 39.771,
+   "end": 45.529
+  },
+  {
+   "start": 46.114,
+   "end": 50.82
+  }
+ ],
+ "voEnd": 50.82
+}
