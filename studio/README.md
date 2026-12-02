@@ -32,7 +32,7 @@ COMP=GlowiReel node tools/stills.mjs 30 120 300 ...     # half-res stills into o
 python3 tools/sheet.py out/sheet.jpg 30 120 300 ...     # contact sheet — LOOK at it, fix overlaps/empty frames
 # 4. render + master
 CHROME=$(ls -d /opt/pw-browsers/chromium-*/chrome-linux*/chrome 2>/dev/null | head -1)
-npx remotion render GlowiReel out/raw.mp4 --browser-executable=$CHROME --concurrency=2 --crf=18 --log=error
+npx remotion render GlowiReel out/raw.mp4 --browser-executable=$CHROME --concurrency=1 --gl=swangle --crf=18 --log=error
 ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.0:LRA=11" -ar 48000 -c:a aac -b:a 192k -movflags +faststart out/reel.mp4
 ```
 `tools/stills.mjs` finds Chrome under /opt/pw-browsers (or uses $CHROME). Full render of ~50 s takes ~8–12 min on 2 cores — run it in the background.
@@ -61,3 +61,4 @@ under the voice (`transitionGain` 0.24 in bed.json overrides). Use it in every n
 - Keep text off the top 230–420 px band while captions are on screen; keep key visuals in the middle 60% (Instagram UI covers the bottom ~300 px and the right edge).
 - A scene that starts empty for >1 s looks broken: start drawing at the sentence start, not at a later word.
 - Charts drawn from study results must say "illustrative" unless the numbers are the study's real data.
+- Render with `--concurrency=1 --gl=swangle` (2026-12-02): with `--concurrency=2` about a quarter of the frames of blur-heavy scenes came out as tiled garbage (repeated caption strips) although the half-res stills looked fine. Always scan the final mp4 for broken frames before committing (e.g. compare each frame with itself shifted by ~1/5 of the height; tiled frames are near-identical).
