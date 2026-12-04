@@ -1,0 +1,1151 @@
+{
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.018,
+   "end": 0.195,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "does",
+   "start": 0.195,
+   "end": 0.373,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "a",
+   "start": 0.373,
+   "end": 0.55,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "wool",
+   "start": 0.55,
+   "end": 0.727,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "sweater",
+   "start": 0.727,
+   "end": 1.041,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "make",
+   "start": 1.041,
+   "end": 1.355,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "your",
+   "start": 1.355,
+   "end": 1.532,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "skin",
+   "start": 1.532,
+   "end": 1.709,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "itch?",
+   "start": 1.709,
+   "end": 1.887,
+   "key": true,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "Most",
+   "start": 2.467,
+   "end": 2.651,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "people",
+   "start": 2.651,
+   "end": 2.978,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "blame",
+   "start": 2.978,
+   "end": 3.304,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "an",
+   "start": 3.304,
+   "end": 3.488,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "allergy.",
+   "start": 3.488,
+   "end": 3.956,
+   "key": true,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "But",
+   "start": 4.363,
+   "end": 4.584,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "research",
+   "start": 4.584,
+   "end": 4.973,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "finds",
+   "start": 4.973,
+   "end": 5.193,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "little",
+   "start": 5.193,
+   "end": 5.583,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "evidence",
+   "start": 5.583,
+   "end": 6.311,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "that",
+   "start": 6.311,
+   "end": 6.531,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "wool",
+   "start": 6.531,
+   "end": 6.752,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "itself",
+   "start": 6.752,
+   "end": 7.141,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "is",
+   "start": 7.141,
+   "end": 7.361,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "an",
+   "start": 7.361,
+   "end": 7.582,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "allergen.",
+   "start": 7.582,
+   "end": 8.14,
+   "key": true,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "The",
+   "start": 8.714,
+   "end": 8.918,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "itch",
+   "start": 8.918,
+   "end": 9.122,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "is",
+   "start": 9.122,
+   "end": 9.327,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "mechanical.",
+   "start": 9.327,
+   "end": 10.002,
+   "key": true,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "Wool",
+   "start": 10.411,
+   "end": 10.606,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "is",
+   "start": 10.606,
+   "end": 10.8,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "made",
+   "start": 10.8,
+   "end": 11.145,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "of",
+   "start": 11.145,
+   "end": 11.339,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "countless",
+   "start": 11.339,
+   "end": 11.683,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "fibres,",
+   "start": 11.683,
+   "end": 12.028,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "and",
+   "start": 12.364,
+   "end": 12.551,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "their",
+   "start": 12.551,
+   "end": 12.739,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "tiny",
+   "start": 12.739,
+   "end": 13.07,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "ends",
+   "start": 13.07,
+   "end": 13.257,
+   "key": true,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "stick",
+   "start": 13.257,
+   "end": 13.444,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "out",
+   "start": 13.444,
+   "end": 13.631,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "of",
+   "start": 13.631,
+   "end": 13.819,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "the",
+   "start": 13.819,
+   "end": 14.006,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "knit.",
+   "start": 14.006,
+   "end": 14.193,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "Thin",
+   "start": 14.791,
+   "end": 15.012,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "ends",
+   "start": 15.012,
+   "end": 15.234,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "bend",
+   "start": 15.234,
+   "end": 15.455,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "away",
+   "start": 15.455,
+   "end": 15.846,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "like",
+   "start": 15.846,
+   "end": 16.238,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "soft",
+   "start": 16.238,
+   "end": 16.459,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "grass.",
+   "start": 16.459,
+   "end": 16.68,
+   "key": true,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "Thick",
+   "start": 17.086,
+   "end": 17.321,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "ends",
+   "start": 17.321,
+   "end": 17.556,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "stay",
+   "start": 17.556,
+   "end": 17.791,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "stiff,",
+   "start": 17.791,
+   "end": 18.026,
+   "key": true,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "press",
+   "start": 18.026,
+   "end": 18.261,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "into",
+   "start": 18.261,
+   "end": 18.676,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "your",
+   "start": 18.676,
+   "end": 18.911,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "skin,",
+   "start": 18.911,
+   "end": 19.146,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "and",
+   "start": 19.146,
+   "end": 19.381,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "set",
+   "start": 19.381,
+   "end": 19.616,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "off",
+   "start": 19.616,
+   "end": 19.851,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "itch",
+   "start": 19.851,
+   "end": 20.086,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "nerves.",
+   "start": 20.086,
+   "end": 20.502,
+   "key": true,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "A",
+   "start": 21.083,
+   "end": 21.304,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "2017",
+   "start": 21.304,
+   "end": 21.816,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "review",
+   "start": 21.816,
+   "end": 22.207,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "put",
+   "start": 22.207,
+   "end": 22.429,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "the",
+   "start": 22.429,
+   "end": 22.65,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "line",
+   "start": 22.65,
+   "end": 23.042,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "at",
+   "start": 23.042,
+   "end": 23.263,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "about",
+   "start": 23.263,
+   "end": 23.655,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "30",
+   "start": 23.655,
+   "end": 24.166,
+   "key": true,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "microns.",
+   "start": 24.166,
+   "end": 24.558,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "Fibres",
+   "start": 24.977,
+   "end": 25.29,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "thicker",
+   "start": 25.29,
+   "end": 25.602,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "than",
+   "start": 25.602,
+   "end": 25.779,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "that",
+   "start": 25.779,
+   "end": 25.955,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "are",
+   "start": 25.955,
+   "end": 26.268,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "the",
+   "start": 26.268,
+   "end": 26.444,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "ones",
+   "start": 26.444,
+   "end": 26.757,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "that",
+   "start": 26.757,
+   "end": 26.933,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "prickle.",
+   "start": 26.933,
+   "end": 27.246,
+   "key": true,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "Lanolin,",
+   "start": 27.828,
+   "end": 28.342,
+   "key": true,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "the",
+   "start": 28.342,
+   "end": 28.544,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "natural",
+   "start": 28.544,
+   "end": 29.058,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "grease",
+   "start": 29.058,
+   "end": 29.416,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "in",
+   "start": 29.416,
+   "end": 29.618,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "wool,",
+   "start": 29.618,
+   "end": 29.82,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "can",
+   "start": 29.82,
+   "end": 30.023,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "cause",
+   "start": 30.023,
+   "end": 30.381,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "a",
+   "start": 30.381,
+   "end": 30.583,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "real",
+   "start": 30.583,
+   "end": 30.786,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "allergy.",
+   "start": 30.786,
+   "end": 31.299,
+   "key": true,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "But",
+   "start": 31.705,
+   "end": 31.913,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "it's",
+   "start": 31.913,
+   "end": 32.121,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "uncommon.",
+   "start": 32.121,
+   "end": 32.648,
+   "key": true,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "So",
+   "start": 33.243,
+   "end": 33.397,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "you",
+   "start": 33.397,
+   "end": 33.551,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "may",
+   "start": 33.551,
+   "end": 33.705,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "not",
+   "start": 33.705,
+   "end": 33.859,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "have",
+   "start": 33.859,
+   "end": 34.132,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "to",
+   "start": 34.132,
+   "end": 34.286,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "give",
+   "start": 34.286,
+   "end": 34.559,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "up",
+   "start": 34.559,
+   "end": 34.713,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "wool.",
+   "start": 34.713,
+   "end": 34.867,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "Choose",
+   "start": 35.285,
+   "end": 35.595,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "superfine",
+   "start": 35.595,
+   "end": 36.175,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "merino,",
+   "start": 36.175,
+   "end": 36.62,
+   "key": true,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "wear",
+   "start": 36.976,
+   "end": 37.152,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "a",
+   "start": 37.152,
+   "end": 37.327,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "cotton",
+   "start": 37.327,
+   "end": 37.638,
+   "key": true,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "layer",
+   "start": 37.638,
+   "end": 37.814,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "underneath,",
+   "start": 37.814,
+   "end": 38.26,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "and",
+   "start": 38.545,
+   "end": 38.742,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "moisturize",
+   "start": 38.742,
+   "end": 39.393,
+   "key": true,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "your",
+   "start": 39.393,
+   "end": 39.589,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "skin.",
+   "start": 39.589,
+   "end": 39.786,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "It",
+   "start": 40.363,
+   "end": 40.54,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "wasn't",
+   "start": 40.54,
+   "end": 40.716,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "your",
+   "start": 40.716,
+   "end": 40.892,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "immune",
+   "start": 40.892,
+   "end": 41.34,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "system.",
+   "start": 41.34,
+   "end": 41.652,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "It",
+   "start": 42.081,
+   "end": 42.265,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "was",
+   "start": 42.265,
+   "end": 42.45,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "a",
+   "start": 42.45,
+   "end": 42.634,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "crowd",
+   "start": 42.634,
+   "end": 42.818,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "of",
+   "start": 42.818,
+   "end": 43.003,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "tiny",
+   "start": 43.003,
+   "end": 43.329,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "needles.",
+   "start": 43.329,
+   "end": 43.655,
+   "key": true,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "Glowi",
+   "start": 44.054,
+   "end": 44.42,
+   "key": true,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "helps",
+   "start": 44.42,
+   "end": 44.627,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "you",
+   "start": 44.627,
+   "end": 44.834,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "see",
+   "start": 44.834,
+   "end": 45.042,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "what",
+   "start": 45.042,
+   "end": 45.249,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "your",
+   "start": 45.249,
+   "end": 45.456,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "skin",
+   "start": 45.456,
+   "end": 45.663,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "reacts",
+   "start": 45.663,
+   "end": 45.87,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "to.",
+   "start": 45.87,
+   "end": 46.077,
+   "key": false,
+   "s": 7,
+   "line": 31
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.018,
+   "end": 1.887
+  },
+  {
+   "start": 2.467,
+   "end": 8.14
+  },
+  {
+   "start": 8.714,
+   "end": 14.193
+  },
+  {
+   "start": 14.791,
+   "end": 20.502
+  },
+  {
+   "start": 21.083,
+   "end": 27.246
+  },
+  {
+   "start": 27.828,
+   "end": 32.648
+  },
+  {
+   "start": 33.243,
+   "end": 39.786
+  },
+  {
+   "start": 40.363,
+   "end": 46.077
+  }
+ ],
+ "voEnd": 46.077
+}
