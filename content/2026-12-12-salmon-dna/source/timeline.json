@@ -1,0 +1,1115 @@
+{
+ "words": [
+  {
+   "text": "Can",
+   "start": 0.016,
+   "end": 0.256,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "salmon",
+   "start": 0.256,
+   "end": 0.682,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "DNA",
+   "start": 0.682,
+   "end": 0.922,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "cream",
+   "start": 0.922,
+   "end": 1.163,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "rebuild",
+   "start": 1.163,
+   "end": 1.588,
+   "key": true,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "your",
+   "start": 1.588,
+   "end": 1.828,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "skin?",
+   "start": 1.828,
+   "end": 2.069,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "It's",
+   "start": 2.66,
+   "end": 2.895,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "the",
+   "start": 2.895,
+   "end": 3.13,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "viral",
+   "start": 3.13,
+   "end": 3.545,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "K-beauty",
+   "start": 3.545,
+   "end": 3.96,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "ingredient,",
+   "start": 3.96,
+   "end": 4.557,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "PDRN.",
+   "start": 4.814,
+   "end": 5.58,
+   "key": true,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "But",
+   "start": 5.995,
+   "end": 6.171,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "on",
+   "start": 6.171,
+   "end": 6.346,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "top",
+   "start": 6.346,
+   "end": 6.522,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "of",
+   "start": 6.522,
+   "end": 6.698,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "your",
+   "start": 6.698,
+   "end": 6.873,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "skin,",
+   "start": 6.873,
+   "end": 7.049,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "size",
+   "start": 7.267,
+   "end": 7.628,
+   "key": true,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "is",
+   "start": 7.628,
+   "end": 7.832,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "the",
+   "start": 7.832,
+   "end": 8.036,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "problem.",
+   "start": 8.036,
+   "end": 8.397,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "Your",
+   "start": 8.986,
+   "end": 9.21,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "outer",
+   "start": 9.21,
+   "end": 9.605,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "layer",
+   "start": 9.605,
+   "end": 9.828,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "is",
+   "start": 9.828,
+   "end": 10.052,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "a",
+   "start": 10.052,
+   "end": 10.275,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "tight",
+   "start": 10.275,
+   "end": 10.498,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "wall",
+   "start": 10.498,
+   "end": 10.722,
+   "key": true,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "of",
+   "start": 10.722,
+   "end": 10.945,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "flat",
+   "start": 10.945,
+   "end": 11.169,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "cells.",
+   "start": 11.169,
+   "end": 11.392,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "Only",
+   "start": 11.789,
+   "end": 12.151,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "small",
+   "start": 12.151,
+   "end": 12.355,
+   "key": true,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "molecules",
+   "start": 12.355,
+   "end": 13.032,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "slip",
+   "start": 13.032,
+   "end": 13.236,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "through",
+   "start": 13.236,
+   "end": 13.441,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "the",
+   "start": 13.441,
+   "end": 13.645,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "gaps.",
+   "start": 13.645,
+   "end": 13.85,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "In",
+   "start": 14.435,
+   "end": 14.691,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "2000,",
+   "start": 14.691,
+   "end": 15.283,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "dermatologists",
+   "start": 15.599,
+   "end": 16.41,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "proposed",
+   "start": 16.41,
+   "end": 16.914,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "the",
+   "start": 16.914,
+   "end": 17.113,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "500",
+   "start": 17.113,
+   "end": 17.572,
+   "key": true,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "Dalton",
+   "start": 17.572,
+   "end": 17.924,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "rule.",
+   "start": 17.924,
+   "end": 18.275,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "To",
+   "start": 18.689,
+   "end": 18.927,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "get",
+   "start": 18.927,
+   "end": 19.165,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "through",
+   "start": 19.165,
+   "end": 19.403,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "skin,",
+   "start": 19.403,
+   "end": 19.641,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "a",
+   "start": 19.993,
+   "end": 20.195,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "molecule",
+   "start": 20.195,
+   "end": 20.867,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "should",
+   "start": 20.867,
+   "end": 21.07,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "weigh",
+   "start": 21.07,
+   "end": 21.273,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "under",
+   "start": 21.273,
+   "end": 21.632,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "500",
+   "start": 21.632,
+   "end": 22.101,
+   "key": true,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "Daltons.",
+   "start": 22.101,
+   "end": 22.46,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "PDRN",
+   "start": 23.04,
+   "end": 23.396,
+   "key": true,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "fragments",
+   "start": 23.396,
+   "end": 24.026,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "weigh",
+   "start": 24.026,
+   "end": 24.382,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "50,000",
+   "start": 24.382,
+   "end": 25.204,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "to",
+   "start": 25.204,
+   "end": 25.56,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "1.5",
+   "start": 25.56,
+   "end": 26.382,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "million",
+   "start": 26.382,
+   "end": 27.012,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "Daltons.",
+   "start": 27.012,
+   "end": 27.642,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "That's",
+   "start": 28.039,
+   "end": 28.199,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "at",
+   "start": 28.199,
+   "end": 28.36,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "least",
+   "start": 28.36,
+   "end": 28.52,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "100",
+   "start": 28.52,
+   "end": 28.889,
+   "key": true,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "times",
+   "start": 28.889,
+   "end": 29.172,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "over",
+   "start": 29.172,
+   "end": 29.455,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "the",
+   "start": 29.455,
+   "end": 29.615,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "line.",
+   "start": 29.615,
+   "end": 29.899,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "Most",
+   "start": 30.491,
+   "end": 30.771,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "of",
+   "start": 30.771,
+   "end": 31.05,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "the",
+   "start": 31.05,
+   "end": 31.33,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "research",
+   "start": 31.33,
+   "end": 31.824,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "behind",
+   "start": 31.824,
+   "end": 32.319,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "PDRN",
+   "start": 32.319,
+   "end": 32.598,
+   "key": true,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "used",
+   "start": 32.598,
+   "end": 33.093,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "injections,",
+   "start": 33.093,
+   "end": 33.802,
+   "key": true,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "which",
+   "start": 34.184,
+   "end": 34.364,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "skip",
+   "start": 34.364,
+   "end": 34.544,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "the",
+   "start": 34.544,
+   "end": 34.724,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "wall",
+   "start": 34.724,
+   "end": 34.904,
+   "key": true,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "completely.",
+   "start": 34.904,
+   "end": 35.5,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "So",
+   "start": 36.096,
+   "end": 36.309,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "in",
+   "start": 36.309,
+   "end": 36.522,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "a",
+   "start": 36.522,
+   "end": 36.734,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "cream,",
+   "start": 36.734,
+   "end": 36.947,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "it",
+   "start": 37.202,
+   "end": 37.401,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "mostly",
+   "start": 37.401,
+   "end": 37.752,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "stays",
+   "start": 37.752,
+   "end": 37.951,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "on",
+   "start": 37.951,
+   "end": 38.15,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "the",
+   "start": 38.15,
+   "end": 38.349,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "surface,",
+   "start": 38.349,
+   "end": 38.853,
+   "key": true,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "and",
+   "start": 39.27,
+   "end": 39.461,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "the",
+   "start": 39.461,
+   "end": 39.652,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "evidence",
+   "start": 39.652,
+   "end": 40.284,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "that",
+   "start": 40.284,
+   "end": 40.476,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "it",
+   "start": 40.476,
+   "end": 40.667,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "rebuilds",
+   "start": 40.667,
+   "end": 41.005,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "skin",
+   "start": 41.005,
+   "end": 41.196,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "is",
+   "start": 41.196,
+   "end": 41.387,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "thin.",
+   "start": 41.387,
+   "end": 41.578,
+   "key": true,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "Instead,",
+   "start": 42.155,
+   "end": 42.602,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "stick",
+   "start": 42.602,
+   "end": 42.855,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "to",
+   "start": 42.855,
+   "end": 43.108,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "the",
+   "start": 43.108,
+   "end": 43.36,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "basics:",
+   "start": 43.36,
+   "end": 43.807,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "a",
+   "start": 43.807,
+   "end": 44.06,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "moisturizer",
+   "start": 44.06,
+   "end": 44.896,
+   "key": true,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "that",
+   "start": 44.896,
+   "end": 45.149,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "suits",
+   "start": 45.149,
+   "end": 45.401,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "you,",
+   "start": 45.401,
+   "end": 45.654,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "and",
+   "start": 45.654,
+   "end": 45.907,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "sunscreen",
+   "start": 45.907,
+   "end": 46.354,
+   "key": true,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "every",
+   "start": 46.354,
+   "end": 46.995,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "day.",
+   "start": 46.995,
+   "end": 47.248,
+   "key": false,
+   "s": 7,
+   "line": 28
+  },
+  {
+   "text": "Big",
+   "start": 47.838,
+   "end": 48.025,
+   "key": false,
+   "s": 8,
+   "line": 29
+  },
+  {
+   "text": "promise,",
+   "start": 48.025,
+   "end": 48.501,
+   "key": false,
+   "s": 8,
+   "line": 29
+  },
+  {
+   "text": "bigger",
+   "start": 48.501,
+   "end": 48.832,
+   "key": true,
+   "s": 8,
+   "line": 30
+  },
+  {
+   "text": "molecule.",
+   "start": 48.832,
+   "end": 49.452,
+   "key": false,
+   "s": 8,
+   "line": 30
+  },
+  {
+   "text": "Glowi",
+   "start": 49.872,
+   "end": 50.277,
+   "key": true,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "helps",
+   "start": 50.277,
+   "end": 50.506,
+   "key": false,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "you",
+   "start": 50.506,
+   "end": 50.734,
+   "key": false,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "track",
+   "start": 50.734,
+   "end": 50.963,
+   "key": false,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "what",
+   "start": 50.963,
+   "end": 51.192,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "actually",
+   "start": 51.192,
+   "end": 51.773,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "changes",
+   "start": 51.773,
+   "end": 52.178,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "your",
+   "start": 52.178,
+   "end": 52.407,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "skin.",
+   "start": 52.407,
+   "end": 52.636,
+   "key": false,
+   "s": 8,
+   "line": 32
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.016,
+   "end": 2.069
+  },
+  {
+   "start": 2.66,
+   "end": 8.397
+  },
+  {
+   "start": 8.986,
+   "end": 13.85
+  },
+  {
+   "start": 14.435,
+   "end": 22.46
+  },
+  {
+   "start": 23.04,
+   "end": 29.899
+  },
+  {
+   "start": 30.491,
+   "end": 35.5
+  },
+  {
+   "start": 36.096,
+   "end": 41.578
+  },
+  {
+   "start": 42.155,
+   "end": 47.248
+  },
+  {
+   "start": 47.838,
+   "end": 52.636
+  }
+ ],
+ "voEnd": 52.636
+}
