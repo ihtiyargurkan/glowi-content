@@ -1,0 +1,1219 @@
+{
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.02,
+   "end": 0.206,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "do",
+   "start": 0.206,
+   "end": 0.391,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "the",
+   "start": 0.391,
+   "end": 0.577,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "backs",
+   "start": 0.577,
+   "end": 0.762,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "of",
+   "start": 0.762,
+   "end": 0.948,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "your",
+   "start": 0.948,
+   "end": 1.133,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "arms",
+   "start": 1.133,
+   "end": 1.319,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "feel",
+   "start": 1.319,
+   "end": 1.504,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "like",
+   "start": 1.504,
+   "end": 1.832,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "sandpaper,",
+   "start": 1.832,
+   "end": 2.303,
+   "key": true,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "no",
+   "start": 2.649,
+   "end": 2.842,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "matter",
+   "start": 2.842,
+   "end": 3.184,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "how",
+   "start": 3.184,
+   "end": 3.378,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "hard",
+   "start": 3.378,
+   "end": 3.571,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "you",
+   "start": 3.571,
+   "end": 3.764,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "scrub?",
+   "start": 3.764,
+   "end": 3.958,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "It",
+   "start": 4.541,
+   "end": 4.782,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "isn't",
+   "start": 4.782,
+   "end": 5.024,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "dirt,",
+   "start": 5.024,
+   "end": 5.265,
+   "key": true,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "and",
+   "start": 5.402,
+   "end": 5.597,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "it",
+   "start": 5.597,
+   "end": 5.792,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "isn't",
+   "start": 5.792,
+   "end": 5.987,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "acne.",
+   "start": 5.987,
+   "end": 6.332,
+   "key": true,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "It's",
+   "start": 6.745,
+   "end": 6.942,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "called",
+   "start": 6.942,
+   "end": 7.291,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "keratosis",
+   "start": 7.291,
+   "end": 7.943,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "pilaris,",
+   "start": 7.943,
+   "end": 8.444,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "and",
+   "start": 8.681,
+   "end": 8.856,
+   "key": false,
+   "s": 1,
+   "line": 6
+  },
+  {
+   "text": "it's",
+   "start": 8.856,
+   "end": 9.03,
+   "key": false,
+   "s": 1,
+   "line": 6
+  },
+  {
+   "text": "very",
+   "start": 9.03,
+   "end": 9.338,
+   "key": false,
+   "s": 1,
+   "line": 6
+  },
+  {
+   "text": "common.",
+   "start": 9.338,
+   "end": 9.647,
+   "key": false,
+   "s": 1,
+   "line": 6
+  },
+  {
+   "text": "Your",
+   "start": 10.239,
+   "end": 10.443,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "skin",
+   "start": 10.443,
+   "end": 10.648,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "makes",
+   "start": 10.648,
+   "end": 11.01,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "keratin,",
+   "start": 11.01,
+   "end": 11.529,
+   "key": true,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "a",
+   "start": 11.697,
+   "end": 11.928,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "tough",
+   "start": 11.928,
+   "end": 12.159,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "protein.",
+   "start": 12.159,
+   "end": 12.569,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "Around",
+   "start": 12.981,
+   "end": 13.286,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "some",
+   "start": 13.286,
+   "end": 13.592,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "hair",
+   "start": 13.592,
+   "end": 13.764,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "follicles,",
+   "start": 13.764,
+   "end": 14.203,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "it",
+   "start": 14.475,
+   "end": 14.652,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "piles",
+   "start": 14.652,
+   "end": 14.965,
+   "key": true,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "up",
+   "start": 14.965,
+   "end": 15.141,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "instead",
+   "start": 15.141,
+   "end": 15.454,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "of",
+   "start": 15.454,
+   "end": 15.63,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "shedding.",
+   "start": 15.63,
+   "end": 15.943,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "It",
+   "start": 16.534,
+   "end": 16.712,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "hardens",
+   "start": 16.712,
+   "end": 17.028,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "into",
+   "start": 17.028,
+   "end": 17.343,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "a",
+   "start": 17.343,
+   "end": 17.522,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "tiny",
+   "start": 17.522,
+   "end": 17.838,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "plug,",
+   "start": 17.838,
+   "end": 18.016,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "like",
+   "start": 18.307,
+   "end": 18.563,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "a",
+   "start": 18.563,
+   "end": 18.707,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "cork",
+   "start": 18.707,
+   "end": 18.852,
+   "key": true,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "in",
+   "start": 18.852,
+   "end": 18.996,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "a",
+   "start": 18.996,
+   "end": 19.141,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "bottle.",
+   "start": 19.141,
+   "end": 19.396,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "Each",
+   "start": 19.805,
+   "end": 20.021,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "cork",
+   "start": 20.021,
+   "end": 20.238,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "lifts",
+   "start": 20.238,
+   "end": 20.454,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "a",
+   "start": 20.454,
+   "end": 20.67,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "rough",
+   "start": 20.67,
+   "end": 20.886,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "little",
+   "start": 20.886,
+   "end": 21.269,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "bump.",
+   "start": 21.269,
+   "end": 21.485,
+   "key": true,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "Dry",
+   "start": 22.076,
+   "end": 22.28,
+   "key": true,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "air",
+   "start": 22.28,
+   "end": 22.484,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "makes",
+   "start": 22.484,
+   "end": 22.844,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "the",
+   "start": 22.844,
+   "end": 23.048,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "corks",
+   "start": 23.048,
+   "end": 23.252,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "worse.",
+   "start": 23.252,
+   "end": 23.613,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "In",
+   "start": 24.015,
+   "end": 24.21,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "a",
+   "start": 24.21,
+   "end": 24.404,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "study",
+   "start": 24.404,
+   "end": 24.748,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "of",
+   "start": 24.748,
+   "end": 24.942,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "49",
+   "start": 24.942,
+   "end": 25.39,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "people",
+   "start": 25.39,
+   "end": 25.734,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "with",
+   "start": 25.734,
+   "end": 25.928,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "these",
+   "start": 25.928,
+   "end": 26.272,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "bumps,",
+   "start": 26.272,
+   "end": 26.466,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "80%",
+   "start": 26.879,
+   "end": 27.421,
+   "key": true,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "said",
+   "start": 27.421,
+   "end": 27.656,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "they",
+   "start": 27.656,
+   "end": 27.891,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "changed",
+   "start": 27.891,
+   "end": 28.306,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "with",
+   "start": 28.306,
+   "end": 28.541,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "the",
+   "start": 28.541,
+   "end": 28.776,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "seasons.",
+   "start": 28.776,
+   "end": 29.192,
+   "key": true,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "So",
+   "start": 29.777,
+   "end": 30.004,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "scrubbing",
+   "start": 30.004,
+   "end": 30.405,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "harder",
+   "start": 30.405,
+   "end": 30.807,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "backfires.",
+   "start": 30.807,
+   "end": 31.383,
+   "key": true,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "Dermatologists",
+   "start": 31.783,
+   "end": 32.616,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "warn",
+   "start": 32.616,
+   "end": 32.82,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "it",
+   "start": 32.82,
+   "end": 33.024,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "irritates",
+   "start": 33.024,
+   "end": 33.7,
+   "key": true,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "the",
+   "start": 33.7,
+   "end": 33.904,
+   "key": false,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "skin",
+   "start": 33.904,
+   "end": 34.108,
+   "key": false,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "and",
+   "start": 34.108,
+   "end": 34.313,
+   "key": false,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "can",
+   "start": 34.313,
+   "end": 34.517,
+   "key": false,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "make",
+   "start": 34.517,
+   "end": 34.878,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "the",
+   "start": 34.878,
+   "end": 35.083,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "bumps",
+   "start": 35.083,
+   "end": 35.287,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "worse.",
+   "start": 35.287,
+   "end": 35.648,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "Instead,",
+   "start": 36.236,
+   "end": 36.645,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "soften",
+   "start": 36.645,
+   "end": 37.054,
+   "key": true,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "them.",
+   "start": 37.054,
+   "end": 37.285,
+   "key": false,
+   "s": 6,
+   "line": 24
+  },
+  {
+   "text": "Use",
+   "start": 37.686,
+   "end": 38.059,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "a",
+   "start": 38.059,
+   "end": 38.269,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "cream",
+   "start": 38.269,
+   "end": 38.479,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "with",
+   "start": 38.479,
+   "end": 38.69,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "urea",
+   "start": 38.69,
+   "end": 39.062,
+   "key": true,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "or",
+   "start": 39.062,
+   "end": 39.272,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "lactic",
+   "start": 39.272,
+   "end": 39.645,
+   "key": true,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "acid",
+   "start": 39.645,
+   "end": 40.017,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "on",
+   "start": 40.017,
+   "end": 40.227,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "damp",
+   "start": 40.227,
+   "end": 40.438,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "skin,",
+   "start": 40.438,
+   "end": 40.648,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "and",
+   "start": 41.049,
+   "end": 41.291,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "keep",
+   "start": 41.291,
+   "end": 41.533,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "showers",
+   "start": 41.533,
+   "end": 41.961,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "short",
+   "start": 41.961,
+   "end": 42.203,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "and",
+   "start": 42.203,
+   "end": 42.445,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "warm.",
+   "start": 42.445,
+   "end": 42.687,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "Smooth",
+   "start": 43.268,
+   "end": 43.508,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "arms",
+   "start": 43.508,
+   "end": 43.748,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "don't",
+   "start": 43.748,
+   "end": 43.988,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "come",
+   "start": 43.988,
+   "end": 44.413,
+   "key": false,
+   "s": 7,
+   "line": 29
+  },
+  {
+   "text": "from",
+   "start": 44.413,
+   "end": 44.652,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "scrubbing",
+   "start": 44.652,
+   "end": 45.077,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "harder.",
+   "start": 45.077,
+   "end": 45.502,
+   "key": false,
+   "s": 7,
+   "line": 30
+  },
+  {
+   "text": "They",
+   "start": 45.906,
+   "end": 46.081,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "come",
+   "start": 46.081,
+   "end": 46.39,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "from",
+   "start": 46.39,
+   "end": 46.565,
+   "key": false,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "softening.",
+   "start": 46.565,
+   "end": 47.009,
+   "key": true,
+   "s": 7,
+   "line": 31
+  },
+  {
+   "text": "Glowi",
+   "start": 47.597,
+   "end": 47.951,
+   "key": true,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "helps",
+   "start": 47.951,
+   "end": 48.152,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "you",
+   "start": 48.152,
+   "end": 48.353,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "see",
+   "start": 48.353,
+   "end": 48.553,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "what",
+   "start": 48.553,
+   "end": 48.754,
+   "key": false,
+   "s": 8,
+   "line": 33
+  },
+  {
+   "text": "your",
+   "start": 48.754,
+   "end": 48.954,
+   "key": false,
+   "s": 8,
+   "line": 33
+  },
+  {
+   "text": "skin",
+   "start": 48.954,
+   "end": 49.155,
+   "key": false,
+   "s": 8,
+   "line": 33
+  },
+  {
+   "text": "needs,",
+   "start": 49.155,
+   "end": 49.355,
+   "key": false,
+   "s": 8,
+   "line": 33
+  },
+  {
+   "text": "season",
+   "start": 49.637,
+   "end": 50.05,
+   "key": false,
+   "s": 8,
+   "line": 34
+  },
+  {
+   "text": "by",
+   "start": 50.05,
+   "end": 50.284,
+   "key": false,
+   "s": 8,
+   "line": 34
+  },
+  {
+   "text": "season.",
+   "start": 50.284,
+   "end": 50.698,
+   "key": false,
+   "s": 8,
+   "line": 34
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.02,
+   "end": 3.958
+  },
+  {
+   "start": 4.541,
+   "end": 9.647
+  },
+  {
+   "start": 10.239,
+   "end": 15.943
+  },
+  {
+   "start": 16.534,
+   "end": 21.485
+  },
+  {
+   "start": 22.076,
+   "end": 29.192
+  },
+  {
+   "start": 29.777,
+   "end": 35.648
+  },
+  {
+   "start": 36.236,
+   "end": 42.687
+  },
+  {
+   "start": 43.268,
+   "end": 47.009
+  },
+  {
+   "start": 47.597,
+   "end": 50.698
+  }
+ ],
+ "voEnd": 50.698
+}
