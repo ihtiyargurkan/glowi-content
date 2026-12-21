@@ -1,0 +1,1239 @@
+{
+ "words": [
+  {
+   "text": "Where",
+   "start": 0.018,
+   "end": 0.293,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "did",
+   "start": 0.293,
+   "end": 0.449,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "your",
+   "start": 0.449,
+   "end": 0.604,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "baby",
+   "start": 0.604,
+   "end": 0.879,
+   "key": true,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "face",
+   "start": 0.879,
+   "end": 1.154,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "go?",
+   "start": 1.154,
+   "end": 1.309,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "Most",
+   "start": 1.891,
+   "end": 2.065,
+   "key": false,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "of",
+   "start": 2.065,
+   "end": 2.24,
+   "key": false,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "us",
+   "start": 2.24,
+   "end": 2.415,
+   "key": false,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "blame",
+   "start": 2.415,
+   "end": 2.723,
+   "key": false,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "gravity,",
+   "start": 2.723,
+   "end": 3.167,
+   "key": true,
+   "s": 1,
+   "line": 1
+  },
+  {
+   "text": "or",
+   "start": 3.361,
+   "end": 3.549,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "loose",
+   "start": 3.549,
+   "end": 3.88,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "skin.",
+   "start": 3.88,
+   "end": 4.068,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "But",
+   "start": 4.467,
+   "end": 4.636,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "a",
+   "start": 4.636,
+   "end": 4.805,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "lot",
+   "start": 4.805,
+   "end": 4.973,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "of",
+   "start": 4.973,
+   "end": 5.142,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "it",
+   "start": 5.142,
+   "end": 5.31,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "happens",
+   "start": 5.31,
+   "end": 5.609,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "underneath.",
+   "start": 5.609,
+   "end": 6.037,
+   "key": true,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "Under",
+   "start": 6.615,
+   "end": 6.988,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "your",
+   "start": 6.988,
+   "end": 7.199,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "skin",
+   "start": 7.199,
+   "end": 7.411,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "sit",
+   "start": 7.411,
+   "end": 7.622,
+   "key": false,
+   "s": 2,
+   "line": 5
+  },
+  {
+   "text": "soft",
+   "start": 7.622,
+   "end": 7.833,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "pads",
+   "start": 7.833,
+   "end": 8.044,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "of",
+   "start": 8.044,
+   "end": 8.256,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "fat,",
+   "start": 8.256,
+   "end": 8.467,
+   "key": true,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "stacked",
+   "start": 8.78,
+   "end": 9.204,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "in",
+   "start": 9.204,
+   "end": 9.443,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "two",
+   "start": 9.443,
+   "end": 9.683,
+   "key": true,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "layers.",
+   "start": 9.683,
+   "end": 9.922,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "Like",
+   "start": 10.325,
+   "end": 10.714,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "cushions,",
+   "start": 10.714,
+   "end": 11.103,
+   "key": true,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "they",
+   "start": 11.232,
+   "end": 11.428,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "hold",
+   "start": 11.428,
+   "end": 11.624,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "your",
+   "start": 11.624,
+   "end": 11.82,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "cheeks",
+   "start": 11.82,
+   "end": 12.015,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "up.",
+   "start": 12.015,
+   "end": 12.211,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "With",
+   "start": 12.813,
+   "end": 13.009,
+   "key": false,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "time,",
+   "start": 13.009,
+   "end": 13.354,
+   "key": true,
+   "s": 3,
+   "line": 10
+  },
+  {
+   "text": "those",
+   "start": 13.354,
+   "end": 13.699,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "cushions",
+   "start": 13.699,
+   "end": 14.045,
+   "key": true,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "slowly",
+   "start": 14.045,
+   "end": 14.39,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "deflate.",
+   "start": 14.39,
+   "end": 14.885,
+   "key": true,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "Researchers",
+   "start": 15.286,
+   "end": 15.863,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "compared",
+   "start": 15.863,
+   "end": 16.44,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "scans",
+   "start": 16.44,
+   "end": 16.667,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "of",
+   "start": 16.667,
+   "end": 16.894,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "19",
+   "start": 16.894,
+   "end": 17.419,
+   "key": true,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "adults,",
+   "start": 17.419,
+   "end": 17.821,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "taken",
+   "start": 18.154,
+   "end": 18.425,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "about",
+   "start": 18.425,
+   "end": 18.696,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "11",
+   "start": 18.696,
+   "end": 19.049,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "years",
+   "start": 19.049,
+   "end": 19.203,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "apart.",
+   "start": 19.203,
+   "end": 19.474,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "The",
+   "start": 20.061,
+   "end": 20.298,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "top",
+   "start": 20.298,
+   "end": 20.535,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "layer",
+   "start": 20.535,
+   "end": 20.771,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "lost",
+   "start": 20.771,
+   "end": 21.008,
+   "key": false,
+   "s": 4,
+   "line": 14
+  },
+  {
+   "text": "11%",
+   "start": 21.008,
+   "end": 21.555,
+   "key": true,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "of",
+   "start": 21.555,
+   "end": 21.792,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "its",
+   "start": 21.792,
+   "end": 22.029,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "volume.",
+   "start": 22.029,
+   "end": 22.63,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "The",
+   "start": 23.029,
+   "end": 23.305,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "deep",
+   "start": 23.305,
+   "end": 23.581,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "layer",
+   "start": 23.581,
+   "end": 23.858,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "lost",
+   "start": 23.858,
+   "end": 24.134,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "18%.",
+   "start": 24.134,
+   "end": 24.772,
+   "key": true,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "The",
+   "start": 25.371,
+   "end": 25.547,
+   "key": false,
+   "s": 5,
+   "line": 17
+  },
+  {
+   "text": "frame",
+   "start": 25.547,
+   "end": 25.86,
+   "key": false,
+   "s": 5,
+   "line": 17
+  },
+  {
+   "text": "moves",
+   "start": 25.86,
+   "end": 26.173,
+   "key": false,
+   "s": 5,
+   "line": 17
+  },
+  {
+   "text": "too.",
+   "start": 26.173,
+   "end": 26.35,
+   "key": false,
+   "s": 5,
+   "line": 17
+  },
+  {
+   "text": "Parts",
+   "start": 26.76,
+   "end": 26.969,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "of",
+   "start": 26.969,
+   "end": 27.178,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "the",
+   "start": 27.178,
+   "end": 27.386,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "upper",
+   "start": 27.386,
+   "end": 27.756,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "jaw",
+   "start": 27.756,
+   "end": 27.965,
+   "key": true,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "slowly",
+   "start": 27.965,
+   "end": 28.334,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "draw",
+   "start": 28.334,
+   "end": 28.543,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "back,",
+   "start": 28.543,
+   "end": 28.752,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "so",
+   "start": 29.062,
+   "end": 29.235,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "the",
+   "start": 29.235,
+   "end": 29.409,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "cushions",
+   "start": 29.409,
+   "end": 29.715,
+   "key": true,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "lose",
+   "start": 29.715,
+   "end": 30.021,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "some",
+   "start": 30.021,
+   "end": 30.328,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "support.",
+   "start": 30.328,
+   "end": 30.634,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "And",
+   "start": 31.278,
+   "end": 31.486,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "older",
+   "start": 31.486,
+   "end": 31.855,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "skin",
+   "start": 31.855,
+   "end": 32.063,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "makes",
+   "start": 32.063,
+   "end": 32.431,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "less",
+   "start": 32.431,
+   "end": 32.64,
+   "key": false,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "collagen.",
+   "start": 32.64,
+   "end": 33.168,
+   "key": true,
+   "s": 6,
+   "line": 21
+  },
+  {
+   "text": "So",
+   "start": 33.579,
+   "end": 33.754,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "it",
+   "start": 33.754,
+   "end": 33.929,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "tends",
+   "start": 33.929,
+   "end": 34.105,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "to",
+   "start": 34.105,
+   "end": 34.28,
+   "key": false,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "drape,",
+   "start": 34.28,
+   "end": 34.59,
+   "key": true,
+   "s": 6,
+   "line": 22
+  },
+  {
+   "text": "instead",
+   "start": 34.83,
+   "end": 35.176,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "of",
+   "start": 35.176,
+   "end": 35.372,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "springing",
+   "start": 35.372,
+   "end": 35.718,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "back.",
+   "start": 35.718,
+   "end": 35.914,
+   "key": false,
+   "s": 6,
+   "line": 23
+  },
+  {
+   "text": "A",
+   "start": 36.514,
+   "end": 36.713,
+   "key": false,
+   "s": 7,
+   "line": 24
+  },
+  {
+   "text": "cream",
+   "start": 36.713,
+   "end": 36.912,
+   "key": false,
+   "s": 7,
+   "line": 24
+  },
+  {
+   "text": "can't",
+   "start": 36.912,
+   "end": 37.112,
+   "key": false,
+   "s": 7,
+   "line": 24
+  },
+  {
+   "text": "refill",
+   "start": 37.112,
+   "end": 37.464,
+   "key": true,
+   "s": 7,
+   "line": 24
+  },
+  {
+   "text": "a",
+   "start": 37.464,
+   "end": 37.663,
+   "key": false,
+   "s": 7,
+   "line": 24
+  },
+  {
+   "text": "cushion.",
+   "start": 37.663,
+   "end": 38.015,
+   "key": false,
+   "s": 7,
+   "line": 24
+  },
+  {
+   "text": "But",
+   "start": 38.422,
+   "end": 38.668,
+   "key": false,
+   "s": 7,
+   "line": 25
+  },
+  {
+   "text": "daily",
+   "start": 38.668,
+   "end": 39.103,
+   "key": false,
+   "s": 7,
+   "line": 25
+  },
+  {
+   "text": "sunscreen,",
+   "start": 39.103,
+   "end": 39.538,
+   "key": true,
+   "s": 7,
+   "line": 25
+  },
+  {
+   "text": "and",
+   "start": 39.538,
+   "end": 39.784,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "not",
+   "start": 39.784,
+   "end": 40.03,
+   "key": false,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "smoking,",
+   "start": 40.03,
+   "end": 40.466,
+   "key": true,
+   "s": 7,
+   "line": 26
+  },
+  {
+   "text": "help",
+   "start": 40.466,
+   "end": 40.712,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "protect",
+   "start": 40.712,
+   "end": 41.147,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "the",
+   "start": 41.147,
+   "end": 41.393,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "fabric",
+   "start": 41.393,
+   "end": 41.828,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "on",
+   "start": 41.828,
+   "end": 42.074,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "top.",
+   "start": 42.074,
+   "end": 42.32,
+   "key": false,
+   "s": 7,
+   "line": 27
+  },
+  {
+   "text": "So",
+   "start": 42.899,
+   "end": 43.085,
+   "key": false,
+   "s": 8,
+   "line": 28
+  },
+  {
+   "text": "your",
+   "start": 43.085,
+   "end": 43.272,
+   "key": false,
+   "s": 8,
+   "line": 28
+  },
+  {
+   "text": "baby",
+   "start": 43.272,
+   "end": 43.603,
+   "key": false,
+   "s": 8,
+   "line": 28
+  },
+  {
+   "text": "face",
+   "start": 43.603,
+   "end": 43.934,
+   "key": false,
+   "s": 8,
+   "line": 28
+  },
+  {
+   "text": "didn't",
+   "start": 43.934,
+   "end": 44.12,
+   "key": false,
+   "s": 8,
+   "line": 29
+  },
+  {
+   "text": "just",
+   "start": 44.12,
+   "end": 44.307,
+   "key": false,
+   "s": 8,
+   "line": 29
+  },
+  {
+   "text": "fall.",
+   "start": 44.307,
+   "end": 44.494,
+   "key": false,
+   "s": 8,
+   "line": 29
+  },
+  {
+   "text": "It",
+   "start": 44.902,
+   "end": 45.069,
+   "key": false,
+   "s": 8,
+   "line": 30
+  },
+  {
+   "text": "changed",
+   "start": 45.069,
+   "end": 45.366,
+   "key": false,
+   "s": 8,
+   "line": 30
+  },
+  {
+   "text": "shape,",
+   "start": 45.366,
+   "end": 45.662,
+   "key": false,
+   "s": 8,
+   "line": 30
+  },
+  {
+   "text": "from",
+   "start": 45.828,
+   "end": 46.003,
+   "key": false,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "the",
+   "start": 46.003,
+   "end": 46.177,
+   "key": false,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "inside.",
+   "start": 46.177,
+   "end": 46.62,
+   "key": true,
+   "s": 8,
+   "line": 31
+  },
+  {
+   "text": "That's",
+   "start": 47.058,
+   "end": 47.284,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "not",
+   "start": 47.284,
+   "end": 47.51,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "a",
+   "start": 47.51,
+   "end": 47.736,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "flaw.",
+   "start": 47.736,
+   "end": 47.962,
+   "key": false,
+   "s": 8,
+   "line": 32
+  },
+  {
+   "text": "That's",
+   "start": 48.376,
+   "end": 48.612,
+   "key": false,
+   "s": 8,
+   "line": 33
+  },
+  {
+   "text": "time.",
+   "start": 48.612,
+   "end": 49.032,
+   "key": true,
+   "s": 8,
+   "line": 33
+  },
+  {
+   "text": "Glowi",
+   "start": 49.619,
+   "end": 49.904,
+   "key": true,
+   "s": 9,
+   "line": 34
+  },
+  {
+   "text": "helps",
+   "start": 49.904,
+   "end": 50.065,
+   "key": false,
+   "s": 9,
+   "line": 34
+  },
+  {
+   "text": "you",
+   "start": 50.065,
+   "end": 50.227,
+   "key": false,
+   "s": 9,
+   "line": 34
+  },
+  {
+   "text": "care",
+   "start": 50.227,
+   "end": 50.512,
+   "key": false,
+   "s": 9,
+   "line": 34
+  },
+  {
+   "text": "for",
+   "start": 50.512,
+   "end": 50.673,
+   "key": false,
+   "s": 9,
+   "line": 35
+  },
+  {
+   "text": "the",
+   "start": 50.673,
+   "end": 50.834,
+   "key": false,
+   "s": 9,
+   "line": 35
+  },
+  {
+   "text": "skin",
+   "start": 50.834,
+   "end": 50.996,
+   "key": false,
+   "s": 9,
+   "line": 35
+  },
+  {
+   "text": "you're",
+   "start": 50.996,
+   "end": 51.281,
+   "key": false,
+   "s": 9,
+   "line": 35
+  },
+  {
+   "text": "in.",
+   "start": 51.281,
+   "end": 51.442,
+   "key": false,
+   "s": 9,
+   "line": 35
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.018,
+   "end": 1.309
+  },
+  {
+   "start": 1.891,
+   "end": 6.037
+  },
+  {
+   "start": 6.615,
+   "end": 12.211
+  },
+  {
+   "start": 12.813,
+   "end": 19.474
+  },
+  {
+   "start": 20.061,
+   "end": 24.772
+  },
+  {
+   "start": 25.371,
+   "end": 30.634
+  },
+  {
+   "start": 31.278,
+   "end": 35.914
+  },
+  {
+   "start": 36.514,
+   "end": 42.32
+  },
+  {
+   "start": 42.899,
+   "end": 49.032
+  },
+  {
+   "start": 49.619,
+   "end": 51.442
+  }
+ ],
+ "voEnd": 51.442
+}
