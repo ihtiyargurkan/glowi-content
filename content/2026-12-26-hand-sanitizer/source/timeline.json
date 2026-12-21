@@ -1,0 +1,1299 @@
+{
+ "words": [
+  {
+   "text": "Is",
+   "start": 0.017,
+   "end": 0.246,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "hand",
+   "start": 0.246,
+   "end": 0.476,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "sanitizer",
+   "start": 0.476,
+   "end": 1.234,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "really",
+   "start": 1.234,
+   "end": 1.64,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "what's",
+   "start": 1.64,
+   "end": 1.869,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "cracking",
+   "start": 1.869,
+   "end": 2.275,
+   "key": true,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "your",
+   "start": 2.275,
+   "end": 2.505,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "hands?",
+   "start": 2.505,
+   "end": 2.734,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "It",
+   "start": 3.311,
+   "end": 3.523,
+   "key": false,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "stings,",
+   "start": 3.523,
+   "end": 3.735,
+   "key": true,
+   "s": 1,
+   "line": 2
+  },
+  {
+   "text": "so",
+   "start": 3.735,
+   "end": 3.947,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "it",
+   "start": 3.947,
+   "end": 4.159,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "gets",
+   "start": 4.159,
+   "end": 4.371,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "the",
+   "start": 4.371,
+   "end": 4.583,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "blame.",
+   "start": 4.583,
+   "end": 4.958,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "But",
+   "start": 5.359,
+   "end": 5.536,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "the",
+   "start": 5.536,
+   "end": 5.712,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "bigger",
+   "start": 5.712,
+   "end": 6.024,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "culprit",
+   "start": 6.024,
+   "end": 6.336,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "is",
+   "start": 6.336,
+   "end": 6.512,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "often",
+   "start": 6.512,
+   "end": 6.824,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "the",
+   "start": 6.824,
+   "end": 7.0,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "sink.",
+   "start": 7.0,
+   "end": 7.176,
+   "key": true,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "Your",
+   "start": 7.793,
+   "end": 7.998,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "skin",
+   "start": 7.998,
+   "end": 8.202,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "is",
+   "start": 8.202,
+   "end": 8.407,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "a",
+   "start": 8.407,
+   "end": 8.612,
+   "key": false,
+   "s": 2,
+   "line": 6
+  },
+  {
+   "text": "wall",
+   "start": 8.612,
+   "end": 8.816,
+   "key": true,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "of",
+   "start": 8.816,
+   "end": 9.021,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "cells,",
+   "start": 9.021,
+   "end": 9.226,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "sealed",
+   "start": 9.478,
+   "end": 9.851,
+   "key": true,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "with",
+   "start": 9.851,
+   "end": 10.062,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "natural",
+   "start": 10.062,
+   "end": 10.597,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "oils.",
+   "start": 10.597,
+   "end": 10.808,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "Soap",
+   "start": 11.208,
+   "end": 11.555,
+   "key": true,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "grabs",
+   "start": 11.555,
+   "end": 11.902,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "oil.",
+   "start": 11.902,
+   "end": 12.248,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "So",
+   "start": 12.664,
+   "end": 12.854,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "with",
+   "start": 12.854,
+   "end": 13.045,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "the",
+   "start": 13.045,
+   "end": 13.236,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "dirt,",
+   "start": 13.236,
+   "end": 13.426,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "it",
+   "start": 13.426,
+   "end": 13.617,
+   "key": false,
+   "s": 2,
+   "line": 11
+  },
+  {
+   "text": "lifts",
+   "start": 13.617,
+   "end": 13.808,
+   "key": false,
+   "s": 2,
+   "line": 11
+  },
+  {
+   "text": "some",
+   "start": 13.808,
+   "end": 14.145,
+   "key": false,
+   "s": 2,
+   "line": 11
+  },
+  {
+   "text": "of",
+   "start": 14.145,
+   "end": 14.336,
+   "key": false,
+   "s": 2,
+   "line": 11
+  },
+  {
+   "text": "your",
+   "start": 14.336,
+   "end": 14.526,
+   "key": false,
+   "s": 2,
+   "line": 11
+  },
+  {
+   "text": "seal,",
+   "start": 14.526,
+   "end": 14.717,
+   "key": false,
+   "s": 2,
+   "line": 11
+  },
+  {
+   "text": "and",
+   "start": 14.717,
+   "end": 14.908,
+   "key": false,
+   "s": 2,
+   "line": 12
+  },
+  {
+   "text": "water",
+   "start": 14.908,
+   "end": 15.245,
+   "key": false,
+   "s": 2,
+   "line": 12
+  },
+  {
+   "text": "rinses",
+   "start": 15.245,
+   "end": 15.582,
+   "key": true,
+   "s": 2,
+   "line": 12
+  },
+  {
+   "text": "it",
+   "start": 15.582,
+   "end": 15.773,
+   "key": false,
+   "s": 2,
+   "line": 12
+  },
+  {
+   "text": "away.",
+   "start": 15.773,
+   "end": 16.11,
+   "key": false,
+   "s": 2,
+   "line": 12
+  },
+  {
+   "text": "Alcohol",
+   "start": 16.694,
+   "end": 17.179,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "can",
+   "start": 17.179,
+   "end": 17.371,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "dissolve",
+   "start": 17.371,
+   "end": 17.856,
+   "key": true,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "those",
+   "start": 17.856,
+   "end": 18.194,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "oils",
+   "start": 18.194,
+   "end": 18.386,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "too.",
+   "start": 18.386,
+   "end": 18.577,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "But",
+   "start": 18.971,
+   "end": 19.175,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "there's",
+   "start": 19.175,
+   "end": 19.537,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "no",
+   "start": 19.537,
+   "end": 19.741,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "scrubbing",
+   "start": 19.741,
+   "end": 20.102,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "and",
+   "start": 20.102,
+   "end": 20.307,
+   "key": false,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "no",
+   "start": 20.307,
+   "end": 20.511,
+   "key": false,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "rinse,",
+   "start": 20.511,
+   "end": 20.872,
+   "key": true,
+   "s": 3,
+   "line": 15
+  },
+  {
+   "text": "and",
+   "start": 21.231,
+   "end": 21.433,
+   "key": false,
+   "s": 3,
+   "line": 16
+  },
+  {
+   "text": "many",
+   "start": 21.433,
+   "end": 21.79,
+   "key": false,
+   "s": 3,
+   "line": 16
+  },
+  {
+   "text": "gels",
+   "start": 21.79,
+   "end": 21.991,
+   "key": false,
+   "s": 3,
+   "line": 16
+  },
+  {
+   "text": "carry",
+   "start": 21.991,
+   "end": 22.348,
+   "key": false,
+   "s": 3,
+   "line": 16
+  },
+  {
+   "text": "their",
+   "start": 22.348,
+   "end": 22.55,
+   "key": false,
+   "s": 3,
+   "line": 17
+  },
+  {
+   "text": "own",
+   "start": 22.55,
+   "end": 22.752,
+   "key": false,
+   "s": 3,
+   "line": 17
+  },
+  {
+   "text": "moisturizer.",
+   "start": 22.752,
+   "end": 23.419,
+   "key": false,
+   "s": 3,
+   "line": 17
+  },
+  {
+   "text": "So",
+   "start": 24.012,
+   "end": 24.204,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "researchers",
+   "start": 24.204,
+   "end": 24.691,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "put",
+   "start": 24.691,
+   "end": 24.883,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "them",
+   "start": 24.883,
+   "end": 25.075,
+   "key": false,
+   "s": 4,
+   "line": 18
+  },
+  {
+   "text": "head",
+   "start": 25.075,
+   "end": 25.267,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "to",
+   "start": 25.267,
+   "end": 25.459,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "head.",
+   "start": 25.459,
+   "end": 25.651,
+   "key": false,
+   "s": 4,
+   "line": 19
+  },
+  {
+   "text": "32",
+   "start": 26.074,
+   "end": 26.514,
+   "key": true,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "nurses",
+   "start": 26.514,
+   "end": 26.852,
+   "key": false,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "tried",
+   "start": 26.852,
+   "end": 27.042,
+   "key": false,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "each",
+   "start": 27.042,
+   "end": 27.233,
+   "key": false,
+   "s": 4,
+   "line": 20
+  },
+  {
+   "text": "one",
+   "start": 27.233,
+   "end": 27.571,
+   "key": false,
+   "s": 4,
+   "line": 21
+  },
+  {
+   "text": "for",
+   "start": 27.571,
+   "end": 27.762,
+   "key": false,
+   "s": 4,
+   "line": 21
+  },
+  {
+   "text": "2",
+   "start": 27.762,
+   "end": 28.202,
+   "key": false,
+   "s": 4,
+   "line": 21
+  },
+  {
+   "text": "weeks.",
+   "start": 28.202,
+   "end": 28.393,
+   "key": false,
+   "s": 4,
+   "line": 21
+  },
+  {
+   "text": "With",
+   "start": 28.796,
+   "end": 29.021,
+   "key": false,
+   "s": 4,
+   "line": 22
+  },
+  {
+   "text": "soap,",
+   "start": 29.021,
+   "end": 29.247,
+   "key": false,
+   "s": 4,
+   "line": 22
+  },
+  {
+   "text": "dryness",
+   "start": 29.406,
+   "end": 29.723,
+   "key": false,
+   "s": 4,
+   "line": 23
+  },
+  {
+   "text": "scores",
+   "start": 29.723,
+   "end": 30.04,
+   "key": false,
+   "s": 4,
+   "line": 23
+  },
+  {
+   "text": "more",
+   "start": 30.04,
+   "end": 30.357,
+   "key": false,
+   "s": 4,
+   "line": 23
+  },
+  {
+   "text": "than",
+   "start": 30.357,
+   "end": 30.536,
+   "key": false,
+   "s": 4,
+   "line": 23
+  },
+  {
+   "text": "doubled.",
+   "start": 30.536,
+   "end": 30.853,
+   "key": true,
+   "s": 4,
+   "line": 23
+  },
+  {
+   "text": "With",
+   "start": 31.262,
+   "end": 31.499,
+   "key": false,
+   "s": 4,
+   "line": 24
+  },
+  {
+   "text": "gel,",
+   "start": 31.499,
+   "end": 31.736,
+   "key": true,
+   "s": 4,
+   "line": 24
+  },
+  {
+   "text": "they",
+   "start": 31.736,
+   "end": 31.973,
+   "key": false,
+   "s": 4,
+   "line": 25
+  },
+  {
+   "text": "didn't",
+   "start": 31.973,
+   "end": 32.211,
+   "key": false,
+   "s": 4,
+   "line": 25
+  },
+  {
+   "text": "rise.",
+   "start": 32.211,
+   "end": 32.63,
+   "key": false,
+   "s": 4,
+   "line": 25
+  },
+  {
+   "text": "Then",
+   "start": 33.214,
+   "end": 33.427,
+   "key": false,
+   "s": 5,
+   "line": 26
+  },
+  {
+   "text": "why",
+   "start": 33.427,
+   "end": 33.64,
+   "key": false,
+   "s": 5,
+   "line": 26
+  },
+  {
+   "text": "does",
+   "start": 33.64,
+   "end": 33.854,
+   "key": false,
+   "s": 5,
+   "line": 26
+  },
+  {
+   "text": "sanitizer",
+   "start": 33.854,
+   "end": 34.559,
+   "key": false,
+   "s": 5,
+   "line": 26
+  },
+  {
+   "text": "sting?",
+   "start": 34.559,
+   "end": 34.772,
+   "key": false,
+   "s": 5,
+   "line": 26
+  },
+  {
+   "text": "It",
+   "start": 35.187,
+   "end": 35.368,
+   "key": false,
+   "s": 5,
+   "line": 27
+  },
+  {
+   "text": "often",
+   "start": 35.368,
+   "end": 35.687,
+   "key": false,
+   "s": 5,
+   "line": 27
+  },
+  {
+   "text": "finds",
+   "start": 35.687,
+   "end": 35.868,
+   "key": false,
+   "s": 5,
+   "line": 27
+  },
+  {
+   "text": "cracks",
+   "start": 35.868,
+   "end": 36.049,
+   "key": true,
+   "s": 5,
+   "line": 27
+  },
+  {
+   "text": "that",
+   "start": 36.049,
+   "end": 36.23,
+   "key": false,
+   "s": 5,
+   "line": 28
+  },
+  {
+   "text": "were",
+   "start": 36.23,
+   "end": 36.549,
+   "key": false,
+   "s": 5,
+   "line": 28
+  },
+  {
+   "text": "already",
+   "start": 36.549,
+   "end": 37.008,
+   "key": false,
+   "s": 5,
+   "line": 28
+  },
+  {
+   "text": "there.",
+   "start": 37.008,
+   "end": 37.328,
+   "key": false,
+   "s": 5,
+   "line": 28
+  },
+  {
+   "text": "The",
+   "start": 37.734,
+   "end": 37.935,
+   "key": false,
+   "s": 5,
+   "line": 29
+  },
+  {
+   "text": "burn",
+   "start": 37.935,
+   "end": 38.136,
+   "key": false,
+   "s": 5,
+   "line": 29
+  },
+  {
+   "text": "is",
+   "start": 38.136,
+   "end": 38.337,
+   "key": false,
+   "s": 5,
+   "line": 29
+  },
+  {
+   "text": "a",
+   "start": 38.337,
+   "end": 38.538,
+   "key": false,
+   "s": 5,
+   "line": 29
+  },
+  {
+   "text": "warning",
+   "start": 38.538,
+   "end": 38.894,
+   "key": true,
+   "s": 5,
+   "line": 29
+  },
+  {
+   "text": "light.",
+   "start": 38.894,
+   "end": 39.095,
+   "key": false,
+   "s": 5,
+   "line": 29
+  },
+  {
+   "text": "Keep",
+   "start": 39.677,
+   "end": 39.949,
+   "key": false,
+   "s": 6,
+   "line": 30
+  },
+  {
+   "text": "washing,",
+   "start": 39.949,
+   "end": 40.431,
+   "key": false,
+   "s": 6,
+   "line": 30
+  },
+  {
+   "text": "but",
+   "start": 40.57,
+   "end": 40.718,
+   "key": false,
+   "s": 6,
+   "line": 31
+  },
+  {
+   "text": "use",
+   "start": 40.718,
+   "end": 40.978,
+   "key": false,
+   "s": 6,
+   "line": 31
+  },
+  {
+   "text": "lukewarm",
+   "start": 40.978,
+   "end": 41.353,
+   "key": true,
+   "s": 6,
+   "line": 31
+  },
+  {
+   "text": "water.",
+   "start": 41.353,
+   "end": 41.614,
+   "key": false,
+   "s": 6,
+   "line": 31
+  },
+  {
+   "text": "Pat",
+   "start": 42.027,
+   "end": 42.256,
+   "key": false,
+   "s": 6,
+   "line": 32
+  },
+  {
+   "text": "until",
+   "start": 42.256,
+   "end": 42.661,
+   "key": false,
+   "s": 6,
+   "line": 32
+  },
+  {
+   "text": "just",
+   "start": 42.661,
+   "end": 42.89,
+   "key": false,
+   "s": 6,
+   "line": 32
+  },
+  {
+   "text": "damp.",
+   "start": 42.89,
+   "end": 43.12,
+   "key": true,
+   "s": 6,
+   "line": 32
+  },
+  {
+   "text": "Then",
+   "start": 43.545,
+   "end": 43.735,
+   "key": false,
+   "s": 6,
+   "line": 33
+  },
+  {
+   "text": "seal",
+   "start": 43.735,
+   "end": 43.925,
+   "key": false,
+   "s": 6,
+   "line": 33
+  },
+  {
+   "text": "it",
+   "start": 43.925,
+   "end": 44.116,
+   "key": false,
+   "s": 6,
+   "line": 33
+  },
+  {
+   "text": "with",
+   "start": 44.116,
+   "end": 44.306,
+   "key": false,
+   "s": 6,
+   "line": 33
+  },
+  {
+   "text": "a",
+   "start": 44.306,
+   "end": 44.497,
+   "key": false,
+   "s": 6,
+   "line": 34
+  },
+  {
+   "text": "thick",
+   "start": 44.497,
+   "end": 44.687,
+   "key": false,
+   "s": 6,
+   "line": 34
+  },
+  {
+   "text": "cream,",
+   "start": 44.687,
+   "end": 44.878,
+   "key": true,
+   "s": 6,
+   "line": 34
+  },
+  {
+   "text": "every",
+   "start": 45.074,
+   "end": 45.463,
+   "key": false,
+   "s": 6,
+   "line": 35
+  },
+  {
+   "text": "time.",
+   "start": 45.463,
+   "end": 45.735,
+   "key": false,
+   "s": 6,
+   "line": 35
+  },
+  {
+   "text": "Your",
+   "start": 46.331,
+   "end": 46.584,
+   "key": false,
+   "s": 7,
+   "line": 36
+  },
+  {
+   "text": "hands",
+   "start": 46.584,
+   "end": 46.837,
+   "key": false,
+   "s": 7,
+   "line": 36
+  },
+  {
+   "text": "don't",
+   "start": 46.837,
+   "end": 47.09,
+   "key": false,
+   "s": 7,
+   "line": 36
+  },
+  {
+   "text": "need",
+   "start": 47.09,
+   "end": 47.343,
+   "key": false,
+   "s": 7,
+   "line": 36
+  },
+  {
+   "text": "less",
+   "start": 47.343,
+   "end": 47.596,
+   "key": false,
+   "s": 7,
+   "line": 36
+  },
+  {
+   "text": "washing.",
+   "start": 47.596,
+   "end": 48.044,
+   "key": false,
+   "s": 7,
+   "line": 36
+  },
+  {
+   "text": "They",
+   "start": 48.474,
+   "end": 48.669,
+   "key": false,
+   "s": 7,
+   "line": 37
+  },
+  {
+   "text": "need",
+   "start": 48.669,
+   "end": 48.863,
+   "key": false,
+   "s": 7,
+   "line": 37
+  },
+  {
+   "text": "cream",
+   "start": 48.863,
+   "end": 49.058,
+   "key": true,
+   "s": 7,
+   "line": 37
+  },
+  {
+   "text": "at",
+   "start": 49.058,
+   "end": 49.252,
+   "key": false,
+   "s": 7,
+   "line": 37
+  },
+  {
+   "text": "the",
+   "start": 49.252,
+   "end": 49.446,
+   "key": false,
+   "s": 7,
+   "line": 37
+  },
+  {
+   "text": "sink.",
+   "start": 49.446,
+   "end": 49.641,
+   "key": true,
+   "s": 7,
+   "line": 37
+  },
+  {
+   "text": "Glowi",
+   "start": 50.242,
+   "end": 50.591,
+   "key": true,
+   "s": 8,
+   "line": 38
+  },
+  {
+   "text": "helps",
+   "start": 50.591,
+   "end": 50.789,
+   "key": false,
+   "s": 8,
+   "line": 38
+  },
+  {
+   "text": "you",
+   "start": 50.789,
+   "end": 50.987,
+   "key": false,
+   "s": 8,
+   "line": 38
+  },
+  {
+   "text": "build",
+   "start": 50.987,
+   "end": 51.184,
+   "key": false,
+   "s": 8,
+   "line": 38
+  },
+  {
+   "text": "a",
+   "start": 51.184,
+   "end": 51.382,
+   "key": false,
+   "s": 8,
+   "line": 39
+  },
+  {
+   "text": "routine",
+   "start": 51.382,
+   "end": 51.884,
+   "key": false,
+   "s": 8,
+   "line": 39
+  },
+  {
+   "text": "that",
+   "start": 51.884,
+   "end": 52.081,
+   "key": false,
+   "s": 8,
+   "line": 39
+  },
+  {
+   "text": "sticks.",
+   "start": 52.081,
+   "end": 52.279,
+   "key": false,
+   "s": 8,
+   "line": 39
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.017,
+   "end": 2.734
+  },
+  {
+   "start": 3.311,
+   "end": 7.176
+  },
+  {
+   "start": 7.793,
+   "end": 16.11
+  },
+  {
+   "start": 16.694,
+   "end": 23.419
+  },
+  {
+   "start": 24.012,
+   "end": 32.63
+  },
+  {
+   "start": 33.214,
+   "end": 39.095
+  },
+  {
+   "start": 39.677,
+   "end": 45.735
+  },
+  {
+   "start": 46.331,
+   "end": 49.641
+  },
+  {
+   "start": 50.242,
+   "end": 52.279
+  }
+ ],
+ "voEnd": 52.279
+}
