@@ -71,7 +71,8 @@ export const CiteB: React.FC<{text: string; k: number; y?: number}> = ({text, k,
     </g>
   ) : null;
 
-export const Chip: React.FC<{x: number; y: number; text: string; k: number; color?: string; size?: number}> = ({x, y, text, k, color = C.white, size = 30}) => {
+export const Chip: React.FC<{x: number; y: number; text: string; k: number; color?: string; size?: number}> = ({x, y, text, k: k0, color = C.white, size = 30}) => {
+  const k = clamp(k0 * 2 - 1); // a label swap (k / 1-k) never shows two labels at once
   if (k < 0.01) return null;
   const w = text.length * size * 0.7 + 52;
   return (

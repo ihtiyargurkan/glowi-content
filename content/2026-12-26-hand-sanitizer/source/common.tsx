@@ -9,7 +9,7 @@ export const camZoom = (k: number, cx = W / 2, cy = H / 2) => `translate(${cx} $
 export const Pill: React.FC<{x: number; y: number; k: number; text: string; sub?: string; color?: string; fill?: string; size?: number; w?: number}> = ({
   x,
   y,
-  k,
+  k: k0,
   text,
   sub,
   color = C.blush,
@@ -17,6 +17,7 @@ export const Pill: React.FC<{x: number; y: number; k: number; text: string; sub?
   size = 40,
   w,
 }) => {
+  const k = Math.max(0, Math.min(1, k0 * 2 - 1)); // a label swap (k / 1-k) never shows two labels at once
   if (k <= 0) return null;
   const ww = w ?? text.length * size * 0.62 + 90;
   return (
