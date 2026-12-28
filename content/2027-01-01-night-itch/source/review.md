@@ -1,0 +1,8 @@
+# Quality gate — 2027-01-01 Why does your skin itch more at night?
+Independent reviewer agent (fresh context, not the builder), studio/QUALITY_RUBRIC.md, contact sheets (1.5 s + hook 0.5 s) + reference sheets (uva, sleep) + display script + caption timing + sources.
+
+Round 1: FAIL — Hook 4 · Visual 3 · Metaphor 4 · Continuity 3 · Legibility 3 · Brand 4 · Accuracy 3 · Audio 4. Main points: cortisol called a "calming hormone"; illustrative cortisol curve rose through the night; "warmer skin, more itch" stated too firmly; "for weeks" not in the source; 75% centre vs 1/6 wedge confusing; flat barrier scene; static clock; tip highlights late; overlaps near the moon.
+→ voice re-synthesized ("your body's own anti-inflammatory signal"; "If these don't help and the itch keeps you up, talk to a doctor."; "8pm" kept on one caption line); curve trough evening→night, even axis, "illustrative curve · Lavery et al., 2016"; "WARMER SKIN CAN ITCH MORE"; "75% OF PEOPLE ITCHED" + "8 PM–MIDNIGHT" wedge label + 3-of-4 people row, count-up on the word; barrier with stars, glowing gaps and droplets; dial sweeps to 24:00 on "shifts"; tips on the night sky, highlights on the spoken word; doctor scene clean; layout pulled inward.
+Round 2 (final): PASS — Hook 4 · Visual richness 4 · Metaphor clarity 4 · Continuity/motion 4 · Legibility/layout 4 · Brand 4 · Accuracy/honesty 4 · Audio 4. Hard fails: none.
+Polish after pass: faint full ghost of the cortisol curve from the scene start; thermometer moved further in.
+Final checks: 1080x1920 H.264 + AAC, 58.7 s, -13.8 LUFS, true peak -1.4 dBTP; tiled-frame scan at 5 fps: 0 suspicious; full-res frames at 1.2, 18.0, 36.0 s checked.
