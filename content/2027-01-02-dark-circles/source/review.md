@@ -1,0 +1,8 @@
+# Quality gate — 2027-01-02 Why do you still have dark circles, even after a full night's sleep?
+Independent reviewer agent (fresh context, not the builder), studio/QUALITY_RUBRIC.md, contact sheets (1.5 s + hook 0.5 s) + reference sheets (uva, water) + display script + caption timing + sources.
+
+Round 1: FAIL — Hook 4 · Visual richness 3 · Metaphor clarity 3 · Continuity 4 · Legibility 4 · Brand 5 · Accuracy 4 · Audio 4 (prov.). Main points: near-empty frames at 4.5–7.5 s (moon + arc), 39 s (lone moon) and a flat icon grid at 40–45 s; "ink under tissue paper" unreadable on mute; brown-shadow label late; face as a pasted card; "no link to how dark they were" slightly overstated; "mostly how your skin is built" overstated; concealer not in sources; "see what's really behind them" close to diagnosis wording.
+→ script: "no link to their dark circles", concealer replaced by "a cool, damp cloth" (Mayo), "They're mostly your skin, not your sleep.", "Glowi helps you track your under-eyes, day by day." Visuals: full-bleed skin with soft fade; illustrative donut of causes (sleep slice shrinks, three causes light up); literal ink lines under tissue; brown synced to the word; tips acted out on the same under-eye (8h pill crossed out, SPF swipe, finger blocked, cool damp cloth); labels enlarged.
+Round 2 (final): PASS — Hook 4 · Visual richness 4 · Metaphor clarity 4 · Continuity/motion 4 · Legibility/layout 4 · Brand 5 · Accuracy/honesty 5 · Audio 4. Hard fails: none.
+Polish after pass: "MOSTLY YOUR SKIN" chip fades out with the end card.
+Final checks: 1080x1920 H.264 + AAC, 56.3 s, -14.0 LUFS, true peak -1.5 dBTP; tiled-frame scan at 5 fps: 0 suspicious; full-res frames at 1.2, 21.0, 44.5 s checked.
