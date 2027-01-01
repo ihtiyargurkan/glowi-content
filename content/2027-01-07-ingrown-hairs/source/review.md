@@ -1,0 +1,6 @@
+# Quality gate — 2027-01-07 Why do you get ingrown hairs after shaving?
+Independent reviewer agent (fresh context, not the builder), studio/QUALITY_RUBRIC.md, contact sheets (1.5 s + hook 0.5 s) + reference sheets (sugar, oily) + display script + timeline + sources; also checked that the 45–83% figure is framed accurately and respectfully.
+
+Round 1 (final): PASS — Hook 4 · Visual richness 4 · Metaphor clarity 4 · Continuity/motion 4 · Legibility/layout 4 · Brand 5 · Accuracy/honesty 4 · Audio 4. Hard fails: none. Framing of 45–83% judged accurate and non-stigmatising (risk attributed to hair shape; "required to shave" explains the rate).
+Fixes applied after the pass: payoff "TIPS ABOVE THE SKIN" now lands on "where the tip ends up" (bumps resolve before the end card); pill "EARLIER US ARMY STUDIES" (source calls them earlier reports); icons show 4–8 in 10 (solid + light) instead of only the upper bound; "OR TRIM, LEAVE 1 MM+" (source: a minimum of 1 mm); closeness gauge labelled on a dark backing; larger small print. Pause "pore wall." → "Your skin…" is a separate TTS sentence with its own pause (tts_cloud.py synthesises each sentence alone).
+Final checks: 1080x1920 H.264 + AAC, 52.4 s, -13.8 LUFS, true peak -1.5 dBTP; tiled-frame scan at 5 fps: 0 suspicious; full-res frames at 1.5, 14.8, 45.8 s checked.
