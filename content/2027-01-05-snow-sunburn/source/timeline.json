@@ -1,0 +1,1251 @@
+{
+ "words": [
+  {
+   "text": "Why",
+   "start": 0.018,
+   "end": 0.207,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "can",
+   "start": 0.207,
+   "end": 0.396,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "your",
+   "start": 0.396,
+   "end": 0.586,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "face",
+   "start": 0.586,
+   "end": 0.92,
+   "key": false,
+   "s": 0,
+   "line": 0
+  },
+  {
+   "text": "get",
+   "start": 0.92,
+   "end": 1.11,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "sunburned",
+   "start": 1.11,
+   "end": 1.59,
+   "key": true,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "on",
+   "start": 1.59,
+   "end": 1.779,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "a",
+   "start": 1.779,
+   "end": 1.969,
+   "key": false,
+   "s": 0,
+   "line": 1
+  },
+  {
+   "text": "freezing",
+   "start": 1.969,
+   "end": 2.303,
+   "key": true,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "ski",
+   "start": 2.303,
+   "end": 2.493,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "day?",
+   "start": 2.493,
+   "end": 2.682,
+   "key": false,
+   "s": 0,
+   "line": 2
+  },
+  {
+   "text": "Because",
+   "start": 3.268,
+   "end": 3.895,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "cold",
+   "start": 3.895,
+   "end": 4.141,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "doesn't",
+   "start": 4.141,
+   "end": 4.388,
+   "key": false,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "block",
+   "start": 4.388,
+   "end": 4.635,
+   "key": true,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "UV.",
+   "start": 4.635,
+   "end": 4.882,
+   "key": true,
+   "s": 1,
+   "line": 3
+  },
+  {
+   "text": "You",
+   "start": 5.305,
+   "end": 5.523,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "feel",
+   "start": 5.523,
+   "end": 5.741,
+   "key": true,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "heat,",
+   "start": 5.741,
+   "end": 5.958,
+   "key": false,
+   "s": 1,
+   "line": 4
+  },
+  {
+   "text": "but",
+   "start": 6.122,
+   "end": 6.331,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "you",
+   "start": 6.331,
+   "end": 6.54,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "can't",
+   "start": 6.54,
+   "end": 6.748,
+   "key": false,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "feel",
+   "start": 6.748,
+   "end": 6.957,
+   "key": true,
+   "s": 1,
+   "line": 5
+  },
+  {
+   "text": "UV",
+   "start": 6.957,
+   "end": 7.166,
+   "key": false,
+   "s": 1,
+   "line": 6
+  },
+  {
+   "text": "at",
+   "start": 7.166,
+   "end": 7.375,
+   "key": false,
+   "s": 1,
+   "line": 6
+  },
+  {
+   "text": "all.",
+   "start": 7.375,
+   "end": 7.583,
+   "key": false,
+   "s": 1,
+   "line": 6
+  },
+  {
+   "text": "The",
+   "start": 8.186,
+   "end": 8.368,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "snow",
+   "start": 8.368,
+   "end": 8.55,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "turns",
+   "start": 8.55,
+   "end": 8.732,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "into",
+   "start": 8.732,
+   "end": 9.055,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "a",
+   "start": 9.055,
+   "end": 9.237,
+   "key": false,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "mirror.",
+   "start": 9.237,
+   "end": 9.559,
+   "key": true,
+   "s": 2,
+   "line": 7
+  },
+  {
+   "text": "It",
+   "start": 9.975,
+   "end": 10.191,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "bounces",
+   "start": 10.191,
+   "end": 10.573,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "UV",
+   "start": 10.573,
+   "end": 10.789,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "back",
+   "start": 10.789,
+   "end": 11.005,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "up,",
+   "start": 11.005,
+   "end": 11.22,
+   "key": false,
+   "s": 2,
+   "line": 8
+  },
+  {
+   "text": "under",
+   "start": 11.496,
+   "end": 11.828,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "your",
+   "start": 11.828,
+   "end": 12.015,
+   "key": false,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "chin,",
+   "start": 12.015,
+   "end": 12.203,
+   "key": true,
+   "s": 2,
+   "line": 9
+  },
+  {
+   "text": "your",
+   "start": 12.357,
+   "end": 12.56,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "nose",
+   "start": 12.56,
+   "end": 12.919,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "and",
+   "start": 12.919,
+   "end": 13.122,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "your",
+   "start": 13.122,
+   "end": 13.325,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "eyes.",
+   "start": 13.325,
+   "end": 13.527,
+   "key": false,
+   "s": 2,
+   "line": 10
+  },
+  {
+   "text": "Up",
+   "start": 14.109,
+   "end": 14.296,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "the",
+   "start": 14.296,
+   "end": 14.483,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "mountain,",
+   "start": 14.483,
+   "end": 14.814,
+   "key": false,
+   "s": 3,
+   "line": 11
+  },
+  {
+   "text": "the",
+   "start": 14.814,
+   "end": 15.001,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "air",
+   "start": 15.001,
+   "end": 15.188,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "is",
+   "start": 15.188,
+   "end": 15.376,
+   "key": false,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "thinner.",
+   "start": 15.376,
+   "end": 15.707,
+   "key": true,
+   "s": 3,
+   "line": 12
+  },
+  {
+   "text": "Less",
+   "start": 16.114,
+   "end": 16.323,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "UV",
+   "start": 16.323,
+   "end": 16.532,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "gets",
+   "start": 16.532,
+   "end": 16.742,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "filtered",
+   "start": 16.742,
+   "end": 17.273,
+   "key": false,
+   "s": 3,
+   "line": 13
+  },
+  {
+   "text": "out",
+   "start": 17.273,
+   "end": 17.483,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "on",
+   "start": 17.483,
+   "end": 17.692,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "the",
+   "start": 17.692,
+   "end": 17.901,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "way",
+   "start": 17.901,
+   "end": 18.111,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "down.",
+   "start": 18.111,
+   "end": 18.32,
+   "key": false,
+   "s": 3,
+   "line": 14
+  },
+  {
+   "text": "So",
+   "start": 18.904,
+   "end": 19.099,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "you",
+   "start": 19.099,
+   "end": 19.294,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "get",
+   "start": 19.294,
+   "end": 19.49,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "hit",
+   "start": 19.49,
+   "end": 19.685,
+   "key": false,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "twice.",
+   "start": 19.685,
+   "end": 20.031,
+   "key": true,
+   "s": 4,
+   "line": 15
+  },
+  {
+   "text": "Once",
+   "start": 20.436,
+   "end": 20.768,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "from",
+   "start": 20.768,
+   "end": 20.956,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "the",
+   "start": 20.956,
+   "end": 21.143,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "sky,",
+   "start": 21.143,
+   "end": 21.331,
+   "key": false,
+   "s": 4,
+   "line": 16
+  },
+  {
+   "text": "and",
+   "start": 21.583,
+   "end": 21.762,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "again",
+   "start": 21.762,
+   "end": 22.078,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "from",
+   "start": 22.078,
+   "end": 22.257,
+   "key": false,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "below.",
+   "start": 22.257,
+   "end": 22.573,
+   "key": true,
+   "s": 4,
+   "line": 17
+  },
+  {
+   "text": "Researchers",
+   "start": 23.174,
+   "end": 23.759,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "measured",
+   "start": 23.759,
+   "end": 24.345,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "UV",
+   "start": 24.345,
+   "end": 24.575,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "at",
+   "start": 24.575,
+   "end": 24.806,
+   "key": false,
+   "s": 5,
+   "line": 18
+  },
+  {
+   "text": "32",
+   "start": 24.806,
+   "end": 25.391,
+   "key": true,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "ski",
+   "start": 25.391,
+   "end": 25.621,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "areas.",
+   "start": 25.621,
+   "end": 26.029,
+   "key": false,
+   "s": 5,
+   "line": 19
+  },
+  {
+   "text": "On",
+   "start": 26.43,
+   "end": 26.678,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "average,",
+   "start": 26.678,
+   "end": 27.498,
+   "key": false,
+   "s": 5,
+   "line": 20
+  },
+  {
+   "text": "UV",
+   "start": 27.498,
+   "end": 27.746,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "bouncing",
+   "start": 27.746,
+   "end": 28.184,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "off",
+   "start": 28.184,
+   "end": 28.432,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "the",
+   "start": 28.432,
+   "end": 28.68,
+   "key": false,
+   "s": 5,
+   "line": 21
+  },
+  {
+   "text": "snow",
+   "start": 28.68,
+   "end": 28.928,
+   "key": false,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "was",
+   "start": 28.928,
+   "end": 29.176,
+   "key": false,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "57%",
+   "start": 29.176,
+   "end": 30.377,
+   "key": true,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "as",
+   "start": 30.377,
+   "end": 30.625,
+   "key": false,
+   "s": 5,
+   "line": 22
+  },
+  {
+   "text": "strong",
+   "start": 30.625,
+   "end": 30.873,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "as",
+   "start": 30.873,
+   "end": 31.12,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "direct",
+   "start": 31.12,
+   "end": 31.559,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "sun.",
+   "start": 31.559,
+   "end": 31.807,
+   "key": false,
+   "s": 5,
+   "line": 23
+  },
+  {
+   "text": "Direct",
+   "start": 32.2,
+   "end": 32.567,
+   "key": false,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "UV",
+   "start": 32.567,
+   "end": 32.775,
+   "key": false,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "peaked",
+   "start": 32.775,
+   "end": 33.143,
+   "key": false,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "at",
+   "start": 33.143,
+   "end": 33.35,
+   "key": false,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "10.",
+   "start": 33.35,
+   "end": 33.558,
+   "key": true,
+   "s": 5,
+   "line": 24
+  },
+  {
+   "text": "Sun",
+   "start": 34.156,
+   "end": 34.416,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "protection",
+   "start": 34.416,
+   "end": 35.075,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "starts",
+   "start": 35.075,
+   "end": 35.335,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "at",
+   "start": 35.335,
+   "end": 35.594,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "UV",
+   "start": 35.594,
+   "end": 35.854,
+   "key": false,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "3.",
+   "start": 35.854,
+   "end": 36.114,
+   "key": true,
+   "s": 6,
+   "line": 25
+  },
+  {
+   "text": "So",
+   "start": 36.526,
+   "end": 36.791,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "on",
+   "start": 36.791,
+   "end": 37.056,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "snow,",
+   "start": 37.056,
+   "end": 37.321,
+   "key": false,
+   "s": 6,
+   "line": 26
+  },
+  {
+   "text": "wear",
+   "start": 37.594,
+   "end": 37.872,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "SPF",
+   "start": 37.872,
+   "end": 38.149,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "50+",
+   "start": 38.149,
+   "end": 38.639,
+   "key": true,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "on",
+   "start": 38.639,
+   "end": 38.916,
+   "key": false,
+   "s": 6,
+   "line": 27
+  },
+  {
+   "text": "all",
+   "start": 38.916,
+   "end": 39.193,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "bare",
+   "start": 39.193,
+   "end": 39.684,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "skin,",
+   "start": 39.684,
+   "end": 39.961,
+   "key": false,
+   "s": 6,
+   "line": 28
+  },
+  {
+   "text": "even",
+   "start": 40.279,
+   "end": 40.561,
+   "key": false,
+   "s": 6,
+   "line": 29
+  },
+  {
+   "text": "under",
+   "start": 40.561,
+   "end": 40.843,
+   "key": false,
+   "s": 6,
+   "line": 29
+  },
+  {
+   "text": "your",
+   "start": 40.843,
+   "end": 41.002,
+   "key": false,
+   "s": 6,
+   "line": 29
+  },
+  {
+   "text": "chin.",
+   "start": 41.002,
+   "end": 41.162,
+   "key": true,
+   "s": 6,
+   "line": 29
+  },
+  {
+   "text": "Add",
+   "start": 41.551,
+   "end": 41.818,
+   "key": false,
+   "s": 6,
+   "line": 30
+  },
+  {
+   "text": "SPF",
+   "start": 41.818,
+   "end": 42.086,
+   "key": false,
+   "s": 6,
+   "line": 30
+  },
+  {
+   "text": "lip",
+   "start": 42.086,
+   "end": 42.353,
+   "key": false,
+   "s": 6,
+   "line": 30
+  },
+  {
+   "text": "balm",
+   "start": 42.353,
+   "end": 42.62,
+   "key": false,
+   "s": 6,
+   "line": 30
+  },
+  {
+   "text": "and",
+   "start": 42.62,
+   "end": 42.887,
+   "key": false,
+   "s": 6,
+   "line": 30
+  },
+  {
+   "text": "goggles,",
+   "start": 42.887,
+   "end": 43.36,
+   "key": true,
+   "s": 6,
+   "line": 30
+  },
+  {
+   "text": "and",
+   "start": 43.36,
+   "end": 43.627,
+   "key": false,
+   "s": 6,
+   "line": 31
+  },
+  {
+   "text": "reapply",
+   "start": 43.627,
+   "end": 44.099,
+   "key": false,
+   "s": 6,
+   "line": 31
+  },
+  {
+   "text": "every",
+   "start": 44.099,
+   "end": 44.778,
+   "key": false,
+   "s": 6,
+   "line": 31
+  },
+  {
+   "text": "2",
+   "start": 44.778,
+   "end": 45.045,
+   "key": true,
+   "s": 6,
+   "line": 31
+  },
+  {
+   "text": "hours.",
+   "start": 45.045,
+   "end": 45.312,
+   "key": false,
+   "s": 6,
+   "line": 31
+  },
+  {
+   "text": "Freezing",
+   "start": 45.897,
+   "end": 46.356,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "air,",
+   "start": 46.356,
+   "end": 46.615,
+   "key": false,
+   "s": 7,
+   "line": 32
+  },
+  {
+   "text": "bright",
+   "start": 46.827,
+   "end": 47.181,
+   "key": false,
+   "s": 7,
+   "line": 33
+  },
+  {
+   "text": "snow,",
+   "start": 47.181,
+   "end": 47.535,
+   "key": false,
+   "s": 7,
+   "line": 33
+  },
+  {
+   "text": "and",
+   "start": 47.774,
+   "end": 47.935,
+   "key": false,
+   "s": 7,
+   "line": 34
+  },
+  {
+   "text": "a",
+   "start": 47.935,
+   "end": 48.096,
+   "key": false,
+   "s": 7,
+   "line": 34
+  },
+  {
+   "text": "burn",
+   "start": 48.096,
+   "end": 48.258,
+   "key": true,
+   "s": 7,
+   "line": 34
+  },
+  {
+   "text": "you",
+   "start": 48.258,
+   "end": 48.419,
+   "key": false,
+   "s": 7,
+   "line": 34
+  },
+  {
+   "text": "never",
+   "start": 48.419,
+   "end": 48.705,
+   "key": false,
+   "s": 7,
+   "line": 35
+  },
+  {
+   "text": "felt",
+   "start": 48.705,
+   "end": 48.867,
+   "key": false,
+   "s": 7,
+   "line": 35
+  },
+  {
+   "text": "coming.",
+   "start": 48.867,
+   "end": 49.152,
+   "key": false,
+   "s": 7,
+   "line": 35
+  },
+  {
+   "text": "Glowi",
+   "start": 49.73,
+   "end": 50.117,
+   "key": true,
+   "s": 8,
+   "line": 36
+  },
+  {
+   "text": "helps",
+   "start": 50.117,
+   "end": 50.336,
+   "key": false,
+   "s": 8,
+   "line": 36
+  },
+  {
+   "text": "you",
+   "start": 50.336,
+   "end": 50.554,
+   "key": false,
+   "s": 8,
+   "line": 36
+  },
+  {
+   "text": "check",
+   "start": 50.554,
+   "end": 50.773,
+   "key": false,
+   "s": 8,
+   "line": 36
+  },
+  {
+   "text": "the",
+   "start": 50.773,
+   "end": 50.991,
+   "key": false,
+   "s": 8,
+   "line": 36
+  },
+  {
+   "text": "UV,",
+   "start": 50.991,
+   "end": 51.21,
+   "key": false,
+   "s": 8,
+   "line": 36
+  },
+  {
+   "text": "not",
+   "start": 51.464,
+   "end": 51.604,
+   "key": false,
+   "s": 8,
+   "line": 37
+  },
+  {
+   "text": "the",
+   "start": 51.604,
+   "end": 51.743,
+   "key": false,
+   "s": 8,
+   "line": 37
+  },
+  {
+   "text": "temperature.",
+   "start": 51.743,
+   "end": 52.311,
+   "key": false,
+   "s": 8,
+   "line": 37
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0.018,
+   "end": 2.682
+  },
+  {
+   "start": 3.268,
+   "end": 7.583
+  },
+  {
+   "start": 8.186,
+   "end": 13.527
+  },
+  {
+   "start": 14.109,
+   "end": 18.32
+  },
+  {
+   "start": 18.904,
+   "end": 22.573
+  },
+  {
+   "start": 23.174,
+   "end": 33.558
+  },
+  {
+   "start": 34.156,
+   "end": 45.312
+  },
+  {
+   "start": 45.897,
+   "end": 49.152
+  },
+  {
+   "start": 49.73,
+   "end": 52.311
+  }
+ ],
+ "voEnd": 52.311
+}
